@@ -33,7 +33,7 @@ else:
 print(f"\n=== Upcoming week: {week} ===", flush=True)
 
 run("update_data.py", "--seasons", "2026", "--week", str(week),
-    "--skip-qb", "--skip-lines", "--skip-team-stats", "--skip-model-inputs")
+    "--skip-qb", "--skip-lines", "--skip-team-stats", "--skip-model-inputs", "--skip-portal")
 run("score_model.py", "--week", str(week))
 run("moneyline_value.py", "--week", str(week))
 run("export_web_data.py")

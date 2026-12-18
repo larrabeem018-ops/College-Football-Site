@@ -362,6 +362,19 @@ def fetch_transfers(roster_prior, player_stats_wide):
     return transfers, transfers_stats
 
 
+def fetch_portal_tracker():
+    """Next cycle's portal entries (e.g. the 2027 cycle during the 2026 season), refreshed on every run
+    so the site's live portal tracker stays current. Empty until the NCAA window opens."""
+    year = UPCOMING_SEASON + 1
+    section(f"Transfer portal tracker ({year} cycle)")
+    df = pd.json_normalize(get("/player/portal", year=year))
+    if df.empty:
+        df = pd.DataFrame(columns=["season", "firstName", "lastName", "position", "origin", "destination",
+                                   "transferDate", "rating", "stars", "eligibility"])
+        print(f"  no {year} portal entries yet (the window hasn't opened)")
+    save(df, f"data/portal_{year}.csv")
+
+
 # ---------------------------------------------------------------------------
 # 7) QB stats -- a per-week/per-game log across every week, plus a season-
 #    total snapshot used for the QB comparison radar chart. Pulled once per
@@ -1167,6 +1180,9 @@ def main():
                         help="ONLY pull the conference player availability (injury) reports, then stop")
     parser.add_argument("--only-pass-locations", action="store_true",
                         help="ONLY pull QB pass-location splits (short/deep x left/middle/right), then stop")
+    parser.add_argument("--only-portal", action="store_true",
+                        help="ONLY pull next cycle's transfer portal entries (live portal tracker), then stop")
+    parser.add_argument("--skip-portal", action="store_true", help="skip the live transfer portal tracker pull")
     parser.add_argument("--only-drives", action="store_true",
                         help="ONLY pull drive-level data (starting field position) for each season, then stop")
     parser.add_argument(
@@ -1218,6 +1234,11 @@ def main():
     if args.only_pass_locations:
         fetch_pass_locations()
         print("\nDone (pass locations only).")
+        return
+
+    if args.only_portal:
+        fetch_portal_tracker()
+        print("\nDone (portal tracker only).")
         return
 
     if args.only_drives:
@@ -1274,6 +1295,14 @@ def main():
                 print(f"  Player stats / EPA fetch failed for {year}: {e}")
     else:
         print("\nSkipping player stats (--skip-player-stats)")
+
+    if not args.skip_portal:
+        try:
+            fetch_portal_tracker()
+        except Exception as e:
+            print(f"  Portal tracker fetch failed: {e}")
+    else:
+        print("\nSkipping portal tracker (--skip-portal)")
 
     if not args.skip_model_inputs:
         fetch_model_inputs()

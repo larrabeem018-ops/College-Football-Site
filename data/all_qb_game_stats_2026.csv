@@ -3397,8 +3397,8 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5298739,Logan Inagawa,Massachusetts,Mid-American,Akron,12,21,104,5.0,3,1,15.8,12,0.5714285714285714
 5212705,Brady Stober,Elon,Coastal Athletic,Towson,16,32,196,6.1,0,1,,12,0.5
 5405931,Jacob Davis,Towson,Coastal Athletic,Elon,35,46,345,7.5,1,0,,12,0.7608695652173914
-5203716,Ethan Drumm,Wofford,Southern,Ole Miss,6,13,78,6.0,0,0,,12,0.46153846153846156
-5439484,Kaeden Gilstrap,Wofford,Southern,Ole Miss,5,11,128,11.6,1,0,,12,0.45454545454545453
+5203716,Ethan Drumm,Wofford,Southern,Ole Miss,6,13,78,6.0,0,0,,12,0.4615384615384615
+5439484,Kaeden Gilstrap,Wofford,Southern,Ole Miss,5,11,128,11.6,1,0,,12,0.4545454545454545
 4911529,Trinidad Chambliss,Ole Miss,SEC,Wofford,19,20,367,18.4,5,0,96.8,12,0.95
 4685391,Walker Howard,Ole Miss,SEC,Wofford,6,9,88,9.8,1,0,4.3,12,0.6666666666666666
 5141506,Deuce Knight,Ole Miss,SEC,Wofford,5,6,107,17.8,1,0,99.7,12,0.8333333333333334
@@ -3427,7 +3427,7 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5092275,Ty Dieffenbach,UCLA,Big Ten,Michigan,19,30,188,6.3,0,1,9.8,12,0.6333333333333333
 5010409,Jayden Mandal,Fresno State,Pac-12,Colorado State,15,17,191,11.2,3,0,74.8,12,0.8823529411764706
 5079443,Hauss Hejny,Colorado State,Pac-12,Fresno State,27,37,413,11.2,2,1,86.3,12,0.7297297297297297
-4685345,JC French,Cincinnati,Big 12,Colorado,18,19,208,10.9,2,0,63.3,12,0.9473684210526315
+4685345,JC French,Cincinnati,Big 12,Colorado,18,19,208,10.9,2,0,63.3,12,0.9473684210526316
 5079771,Isaac Wilson,Colorado,Big 12,Cincinnati,16,26,312,12.0,3,3,55.7,12,0.6153846153846154
 5193346,Quinn Henicle,Old Dominion,Sun Belt,UConn,9,15,99,6.6,2,0,34.4,12,0.6
 5091836,Jaxon Potter,Old Dominion,Sun Belt,UConn,23,29,240,8.3,1,0,49.9,12,0.7931034482758621
@@ -3435,12 +3435,12 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5299776,Charlie Smith,Harvard,Ivy,Yale,15,28,94,3.4,0,3,,12,0.5357142857142857
 5079683,Dante Reno,Yale,Ivy,Harvard,17,24,130,5.4,1,1,,12,0.7083333333333334
 4875733,Pat McQuaide,Villanova,Patriot,Georgetown,19,29,308,10.6,2,1,,12,0.6551724137931034
-5402159,Gavin Beard,Georgetown,Patriot,Villanova,12,28,149,5.3,2,1,,12,0.42857142857142855
+5402159,Gavin Beard,Georgetown,Patriot,Villanova,12,28,149,5.3,2,1,,12,0.4285714285714285
 4685696,Beau Pribula,Virginia,ACC,North Carolina,19,24,297,12.4,4,0,85.9,12,0.7916666666666666
 5199937,Travis Burgess,North Carolina,ACC,Virginia,25,45,354,7.9,1,2,81.7,12,0.5555555555555556
 5155943,James Murphy,Brown,Ivy,Dartmouth,16,28,149,5.3,0,1,,12,0.5714285714285714
 5155398,Grayson Saunier,Dartmouth,Ivy,Brown,24,31,234,7.5,1,0,,12,0.7741935483870968
-5300776,Michael McMaugh,Maine,Coastal Athletic,New Hampshire,10,23,188,8.2,3,0,,12,0.43478260869565216
+5300776,Michael McMaugh,Maine,Coastal Athletic,New Hampshire,10,23,188,8.2,3,0,,12,0.4347826086956521
 5226704,Tommy McLeish,New Hampshire,Coastal Athletic,Maine,27,38,245,6.4,2,0,,12,0.7105263157894737
 5296625,Landon Sims,Wyoming,Mountain West,New Mexico,13,23,142,6.2,1,0,,12,0.5652173913043478
 5122887,Luke Moga,New Mexico,Mountain West,Wyoming,22,40,234,5.9,1,0,,12,0.55
@@ -3482,12 +3482,12 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5078278,Lincoln Kienholz,Louisville,ACC,Pittsburgh,25,41,309,7.5,5,1,50.8,12,0.6097560975609756
 5138131,Deshawn Purdie,Liberty,Conference USA,Western Kentucky,19,25,344,13.8,2,0,88.8,12,0.76
 4920158,Brock Glenn,Western Kentucky,Conference USA,Liberty,24,47,273,5.8,1,0,19.7,12,0.5106382978723404
-5158973,Faizon Brandon,Tennessee,SEC,LSU,1,6,6,1.0,0,1,12.8,12,0.16666666666666666
+5158973,Faizon Brandon,Tennessee,SEC,LSU,1,6,6,1.0,0,1,12.8,12,0.1666666666666666
 5141571,George MacIntyre,Tennessee,SEC,LSU,12,21,79,3.8,1,0,32.7,12,0.5714285714285714
 5078810,Sam Leavitt,LSU,SEC,Tennessee,27,39,222,5.7,1,0,56.5,12,0.6923076923076923
 4685694,Steven Angeli,Syracuse,ACC,Boston College,13,21,164,7.8,0,0,63.7,12,0.6190476190476191
 5216837,Rich Belin,Syracuse,ACC,Boston College,3,5,40,8.0,0,0,52.9,12,0.6
-4870928,Malachi Nelson,Syracuse,ACC,Boston College,12,26,202,7.8,1,0,59.2,12,0.46153846153846156
+4870928,Malachi Nelson,Syracuse,ACC,Boston College,12,26,202,7.8,1,0,59.2,12,0.4615384615384615
 5307005,Mason McKenzie,Boston College,ACC,Syracuse,14,24,131,5.5,2,0,47.2,12,0.5833333333333334
 4812381,Gunnar Smith,Fordham,Patriot,Holy Cross,14,25,163,6.5,1,1,,12,0.56
 5154302,David Lynch,Holy Cross,Patriot,Fordham,16,23,218,9.5,1,0,,12,0.6956521739130435
@@ -3507,7 +3507,7 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5440776,Jacob Tiberi,Chicago State,FCS Independents,Southern Utah,15,34,46,1.4,0,1,,12,0.4411764705882353
 5151171,Will Burns,Southern Utah,Big Sky,Chicago State,7,10,125,12.5,0,0,,12,0.7
 5301114,Carter Carroll,William & Mary,Patriot,Richmond,9,25,106,4.2,1,2,,12,0.36
-5299849,Jack Callaghan,Richmond,Patriot,William & Mary,6,14,101,7.2,1,1,,12,0.42857142857142855
+5299849,Jack Callaghan,Richmond,Patriot,William & Mary,6,14,101,7.2,1,1,,12,0.4285714285714285
 5148803,Brad Jackson,Texas State,Pac-12,Washington State,11,19,122,6.4,1,0,96.2,12,0.5789473684210527
 5263246,Owen Eshelman,Washington State,Pac-12,Texas State,21,33,150,4.5,1,0,31.1,12,0.6363636363636364
 5104738,Ryan Browne,Purdue,Big Ten,Wisconsin,13,32,133,4.2,0,1,44.9,12,0.40625
@@ -3516,17 +3516,17 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5106897,Jack O'Connell,Stonehill,NEC,Wagner,17,29,246,8.5,2,0,,12,0.5862068965517241
 5164567,Kevin White,North Carolina A&T,Coastal Athletic,UAlbany,10,20,109,5.5,1,0,,12,0.5
 5095216,Kai Coln,UAlbany,Coastal Athletic,North Carolina A&T,20,30,211,7.0,2,0,,12,0.6666666666666666
-4917305,Cam'Ron McCoy,Texas Southern,SWAC,Arkansas-Pine Bluff,6,13,30,2.3,0,2,,12,0.46153846153846156
+4917305,Cam'Ron McCoy,Texas Southern,SWAC,Arkansas-Pine Bluff,6,13,30,2.3,0,2,,12,0.4615384615384615
 5163068,Jack Schierholz,Arkansas-Pine Bluff,SWAC,Texas Southern,12,20,265,13.3,3,0,,12,0.6
 5226989,Joey Tomasso,Colgate,Patriot,Bucknell,10,16,93,5.8,1,0,,12,0.625
 5155751,Jackson Kilburg,Colgate,Patriot,Bucknell,4,10,99,9.9,1,0,,12,0.4
 5402059,Emmett Dowling,Bucknell,Patriot,Colgate,25,35,253,7.2,1,2,,12,0.7142857142857143
 5149056,Jadyn Glasser,Central Michigan,Mid-American,Buffalo,10,19,101,5.3,3,2,23.6,12,0.5263157894736842
-5222591,Jason Wright,Buffalo,Mid-American,Central Michigan,6,13,152,11.7,1,0,90.5,12,0.46153846153846156
+5222591,Jason Wright,Buffalo,Mid-American,Central Michigan,6,13,152,11.7,1,0,90.5,12,0.4615384615384615
 5153708,Keali'i Ah Yat,Montana,Big Sky,Montana State,35,50,337,6.7,1,1,,12,0.7
 4684502,Justin Lamson,Montana State,Big Sky,Montana,16,24,265,11.0,3,0,,12,0.6666666666666666
 5081434,Trent Pearman,Clemson,ACC,Duke,17,27,164,6.1,0,0,86.1,12,0.6296296296296297
-4694149,Walker Eget,Duke,ACC,Clemson,16,38,149,3.9,0,1,32.2,12,0.42105263157894735
+4694149,Walker Eget,Duke,ACC,Clemson,16,38,149,3.9,0,1,32.2,12,0.4210526315789473
 5150297,Cale Hellums,Army,American Athletic,East Carolina,7,16,65,4.1,0,1,26.7,12,0.4375
 5075800,Emory Williams,East Carolina,American Athletic,Army,15,23,130,5.7,0,1,30.9,12,0.6521739130434783
 5214646,Luke Fahey,Ohio State,Big Ten,Nebraska,16,27,259,9.6,2,1,95.0,12,0.5925925925925926
@@ -3545,7 +3545,7 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 4695784,Carson Camp,Duquesne,NEC,Central Connecticut,10,20,120,6.0,0,1,,12,0.5
 4711410,Brett Griffis,Central Connecticut,NEC,Duquesne,12,23,118,5.1,0,3,,12,0.5217391304347826
 5083199,Jeremiah Salem,Eastern Illinois,OVC,Charleston Southern,21,35,172,4.9,1,0,,12,0.6
-5113896,Cole Lacrue,Eastern Illinois,OVC,Charleston Southern,3,7,8,1.1,0,0,,12,0.42857142857142855
+5113896,Cole Lacrue,Eastern Illinois,OVC,Charleston Southern,3,7,8,1.1,0,0,,12,0.4285714285714285
 5096134,Keely Watson,South Carolina State,MEAC,Delaware State,19,33,211,6.4,1,0,,12,0.5757575757575758
 5154019,Noah Brannock,Delaware State,MEAC,South Carolina State,22,38,262,6.9,1,0,,12,0.5789473684210527
 5074245,Broc Lowry,Western Michigan,Mid-American,Eastern Michigan,12,18,106,5.9,0,0,29.8,12,0.6666666666666666
@@ -3566,7 +3566,7 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5153361,Nehuel Garcia,Furman,Southern,VMI,3,5,38,7.6,0,0,,12,0.6
 5439109,Trey Smith,Furman,Southern,VMI,8,10,102,10.2,1,0,,12,0.8
 4432703,Jake Garcia,Furman,Southern,VMI,9,13,143,11.0,1,0,,12,0.6923076923076923
-5220473,Jackson Gutierrez,Navy,American Athletic,Memphis,4,11,110,10.0,1,0,54.0,12,0.36363636363636365
+5220473,Jackson Gutierrez,Navy,American Athletic,Memphis,4,11,110,10.0,1,0,54.0,12,0.3636363636363636
 5165807,Marcus Stokes,Memphis,American Athletic,Navy,18,33,202,6.1,0,1,24.5,12,0.5454545454545454
 5291713,Trace Johnson,Tulane,American Athletic,North Texas,17,21,283,13.5,4,1,82.8,12,0.8095238095238095
 5159360,James Tyre,North Texas,American Athletic,Tulane,4,7,63,9.0,0,1,34.2,12,0.5714285714285714
@@ -3590,12 +3590,12 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5230073,Cobey Thompkins,North Carolina Central,MEAC,Morgan State,11,15,171,11.4,1,0,,12,0.7333333333333333
 5221616,Ade Olanegan,Morgan State,MEAC,North Carolina Central,19,33,222,6.7,3,0,,12,0.5757575757575758
 4685440,Kyle Lowe,SE Louisiana,Southland,Nicholls,16,24,153,6.4,2,1,,12,0.6666666666666666
-5226521,Preston Welch,Nicholls,Southland,SE Louisiana,8,29,90,3.1,0,1,,12,0.27586206896551724
+5226521,Preston Welch,Nicholls,Southland,SE Louisiana,8,29,90,3.1,0,1,,12,0.2758620689655172
 4899468,Kaden Anderson,Tarleton State,UAC,North Alabama,23,31,299,9.6,2,1,,12,0.7419354838709677
 4685698,Destin Wade,North Alabama,UAC,Tarleton State,15,28,223,8.0,2,0,,12,0.5357142857142857
 5303183,Bryson Broadway,Stephen F. Austin,Southland,Northwestern State,11,13,164,12.6,1,0,,12,0.8461538461538461
 5303186,JT Kitna,Stephen F. Austin,Southland,Northwestern State,14,19,253,13.3,3,0,,12,0.7368421052631579
-4808719,Zach Wilcke,Northwestern State,Southland,Stephen F. Austin,16,35,146,4.2,0,1,,12,0.45714285714285713
+4808719,Zach Wilcke,Northwestern State,Southland,Stephen F. Austin,16,35,146,4.2,0,1,,12,0.4571428571428571
 5146355,AJ Hairston,Merrimack,FCS Independents,Sacred Heart,15,26,180,6.9,1,0,,12,0.5769230769230769
 5225700,Jack Snyder,Sacred Heart,Coastal Athletic,Merrimack,11,13,124,9.5,2,0,,12,0.8461538461538461
 5299226,Tate Surber,UT Martin,OVC,Southeast Missouri State,19,31,405,13.1,3,2,,12,0.6129032258064516
@@ -3628,11 +3628,11 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 4878822,Jaylon Tolbert,Alcorn State,SWAC,Jackson State,25,39,362,9.3,3,1,,12,0.6410256410256411
 5151370,Anthony Policare,St. Thomas (MN),Pioneer,Valparaiso,14,24,96,4.0,1,0,,12,0.5833333333333334
 5089335,Rowan Keefe,Valparaiso,Pioneer,St. Thomas (MN),13,24,84,3.5,0,2,,12,0.5416666666666666
-5195374,Noah Ehrlich,Valparaiso,Pioneer,St. Thomas (MN),6,13,30,2.3,0,1,,12,0.46153846153846156
+5195374,Noah Ehrlich,Valparaiso,Pioneer,St. Thomas (MN),6,13,30,2.3,0,1,,12,0.4615384615384615
 5436233,Ty'ray Davis,West Florida,UAC,West Georgia,23,36,291,8.1,2,1,,12,0.6388888888888888
 4880196,Colton FitzGerald,West Georgia,UAC,West Florida,21,29,268,9.2,2,1,,12,0.7241379310344828
 5085112,Emmett Brown,Incarnate Word,Southland,East Texas A&M,18,29,313,10.8,4,0,,12,0.6206896551724138
-5441947,Reese Mooney,East Texas A&M,Southland,Incarnate Word,13,27,129,4.8,0,1,,12,0.48148148148148145
+5441947,Reese Mooney,East Texas A&M,Southland,Incarnate Word,13,27,129,4.8,0,1,,12,0.4814814814814814
 5441956,Nicky Johnson,East Texas A&M,Southland,Incarnate Word,10,16,140,8.8,0,1,,12,0.625
 5207934,Austin Carlisle,UL Monroe,Sun Belt,App State,16,22,167,7.6,1,1,69.1,12,0.7272727272727273
 4870999,Malachi Singleton,App State,Sun Belt,UL Monroe,19,32,188,5.9,2,0,31.1,12,0.59375
@@ -3653,7 +3653,7 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5275329,Brady Barrier,McNeese,Southland,Lamar,13,18,164,9.1,2,0,,12,0.7222222222222222
 5154911,Aiden McCown,Lamar,Southland,McNeese,14,29,160,5.5,0,0,,12,0.4827586206896552
 4685334,A.J. Duffy,New Haven,NEC,Mercyhurst,12,24,94,3.9,1,0,,12,0.5
-5227557,Alex Gevaudan,Mercyhurst,NEC,New Haven,1,7,4,0.6,0,0,,12,0.14285714285714285
+5227557,Alex Gevaudan,Mercyhurst,NEC,New Haven,1,7,4,0.6,0,0,,12,0.1428571428571428
 5304132,Tyler Tusai,Mercyhurst,NEC,New Haven,14,21,174,8.3,2,0,,12,0.6666666666666666
 5212648,Mason Holtzclaw,Sam Houston,Conference USA,Middle Tennessee,16,25,191,7.6,3,0,70.7,12,0.64
 5194626,Roman Gagliano,Middle Tennessee,Conference USA,Sam Houston,18,29,189,6.5,1,2,55.2,12,0.6206896551724138
@@ -3665,12 +3665,12 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5223107,Quentin Hayes,The Citadel,Southern,Western Carolina,8,12,78,6.5,0,1,,12,0.6666666666666666
 5441689,Max Grizzell,Utah Tech,Big Sky,Weber State,23,34,267,7.9,2,0,,12,0.6764705882352942
 5439505,Nate Dahle,Weber State,Big Sky,Utah Tech,19,34,228,6.7,2,3,,12,0.5588235294117647
-5225648,Pops Battle,Lindenwood,OVC,Western Illinois,10,23,89,3.9,1,1,,12,0.43478260869565216
+5225648,Pops Battle,Lindenwood,OVC,Western Illinois,10,23,89,3.9,1,1,,12,0.4347826086956521
 5165011,Kennedy McGill,Western Illinois,OVC,Lindenwood,8,16,96,6.0,0,0,,12,0.5
 5226663,Frankie Weaver,Monmouth,Coastal Athletic,Harvard,24,48,228,4.8,1,1,,13,0.5
 5299776,Charlie Smith,Harvard,Ivy,Monmouth,14,22,184,8.4,2,0,,13,0.6363636363636364
 5441396,Aaron Frye,Alabama State,SWAC,Tuskegee,16,27,222,8.2,1,0,,13,0.5925925925925926
-5446108,Amari Yelding,Tuskegee,SIAC,Alabama State,8,19,63,3.3,0,1,,13,0.42105263157894735
+5446108,Amari Yelding,Tuskegee,SIAC,Alabama State,8,19,63,3.3,0,1,,13,0.4210526315789473
 4685740,Max Johnson,Georgia Southern,Sun Belt,Louisiana Tech,18,25,176,7.0,0,0,81.5,13,0.72
 5150998,Blake Baker,Louisiana Tech,Sun Belt,Georgia Southern,10,13,123,9.5,0,1,4.1,13,0.7692307692307693
 5296376,Trey Kukuk,Louisiana Tech,Sun Belt,Georgia Southern,4,8,78,9.8,0,0,32.2,13,0.5
@@ -3686,7 +3686,7 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 4870513,Maddux Madsen,Boise State,Pac-12,Colorado State,20,27,301,11.1,1,1,75.1,13,0.7407407407407407
 4685497,Maalik Murphy,Oregon State,Pac-12,Fresno State,20,26,258,9.9,2,0,58.6,13,0.7692307692307693
 5010409,Jayden Mandal,Fresno State,Pac-12,Oregon State,16,30,187,6.2,1,0,13.0,13,0.5333333333333333
-5146667,Khristian Martin,Fresno State,Pac-12,Oregon State,5,14,58,4.1,0,1,37.6,13,0.35714285714285715
+5146667,Khristian Martin,Fresno State,Pac-12,Oregon State,5,14,58,4.1,0,1,37.6,13,0.3571428571428571
 5295238,Luke Weaver,San José State,Mountain West,North Dakota State,26,50,306,6.1,2,3,56.8,13,0.52
 5297927,Preston Brown,North Dakota State,Mountain West,San José State,12,23,226,9.8,1,1,42.3,13,0.5217391304347826
 5232049,Raymond Moore III,UTEP,Mountain West,Northern Illinois,15,34,194,5.7,2,2,10.0,13,0.4411764705882353
@@ -3708,8 +3708,8 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5382898,Landon Varnes,Kennesaw State,Conference USA,Western Kentucky,22,34,311,9.1,3,0,40.2,13,0.6470588235294118
 4920158,Brock Glenn,Western Kentucky,Conference USA,Kennesaw State,25,34,265,7.8,2,0,58.5,13,0.7352941176470589
 5384797,Brett Holloway,Sam Houston,Conference USA,Florida International,6,10,106,10.6,2,0,36.0,13,0.6
-5384798,Shaan Patel,Sam Houston,Conference USA,Florida International,6,13,68,5.2,0,2,1.3,13,0.46153846153846156
-5212648,Mason Holtzclaw,Sam Houston,Conference USA,Florida International,3,7,10,1.4,0,0,2.0,13,0.42857142857142855
+5384798,Shaan Patel,Sam Houston,Conference USA,Florida International,6,13,68,5.2,0,2,1.3,13,0.4615384615384615
+5212648,Mason Holtzclaw,Sam Houston,Conference USA,Florida International,3,7,10,1.4,0,0,2.0,13,0.4285714285714285
 4870883,J.J. Kohl,Florida International,Conference USA,Sam Houston,19,30,238,7.9,2,2,41.4,13,0.6333333333333333
 5224084,Trey Hedden,New Mexico State,Conference USA,Middle Tennessee,17,29,197,6.8,2,2,55.4,13,0.5862068965517241
 5384718,Kalani McLeod,New Mexico State,Conference USA,Middle Tennessee,10,17,163,9.6,1,1,70.6,13,0.5882352941176471
@@ -3734,7 +3734,7 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 4713649,Drew Dickey,Arkansas State,Sun Belt,Troy,10,13,179,13.8,2,0,86.4,13,0.7692307692307693
 5123665,Trey Owens,Arkansas State,Sun Belt,Troy,6,8,36,4.5,0,1,43.6,13,0.75
 4912647,Austin Novosad,Bowling Green,Mid-American,Massachusetts,7,13,71,5.5,0,0,34.8,13,0.5384615384615384
-5298739,Logan Inagawa,Massachusetts,Mid-American,Bowling Green,4,17,26,1.5,0,0,25.8,13,0.23529411764705882
+5298739,Logan Inagawa,Massachusetts,Mid-American,Bowling Green,4,17,26,1.5,0,0,25.8,13,0.2352941176470588
 5122157,Caden Creel,Jacksonville State,Conference USA,Delaware,18,28,243,8.7,0,0,75.5,13,0.6428571428571429
 5153846,Nick Minicucci,Delaware,Conference USA,Jacksonville State,30,46,282,6.1,0,1,32.1,13,0.6521739130434783
 5138131,Deshawn Purdie,Liberty,Conference USA,Missouri State,21,25,361,14.4,2,0,97.6,13,0.84
@@ -3767,7 +3767,7 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5224011,Baylor Hayes,Tulsa,American Athletic,UTSA,17,26,217,8.3,2,0,55.5,13,0.6538461538461539
 4775136,Owen McCown,UTSA,American Athletic,Tulsa,22,32,353,11.0,2,1,76.1,13,0.6875
 5153708,Keali'i Ah Yat,Montana,Big Sky,Incarnate Word,21,38,298,7.8,4,1,,13,0.5526315789473685
-5085112,Emmett Brown,Incarnate Word,Southland,Montana,23,51,494,9.7,2,1,,13,0.45098039215686275
+5085112,Emmett Brown,Incarnate Word,Southland,Montana,23,51,494,9.7,2,1,,13,0.4509803921568627
 5084084,Kevin Jennings,SMU,ACC,Stanford,26,39,325,8.3,2,0,75.9,13,0.6666666666666666
 4878681,Davis Warren,Stanford,ACC,SMU,31,46,389,8.5,3,2,73.7,13,0.6739130434782609
 5207640,Corey Dailey,Pittsburgh,ACC,California,15,27,180,6.7,1,3,28.7,13,0.5555555555555556
@@ -3813,7 +3813,7 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5132812,Aaron Philo,Florida,SEC,Florida State,9,12,127,10.6,0,0,65.5,13,0.75
 5146575,Graham Knowles,Georgia Tech,ACC,Georgia,3,12,23,1.9,0,0,30.2,13,0.25
 4685578,Gunner Stockton,Georgia,SEC,Georgia Tech,20,26,233,9.0,4,0,95.7,13,0.7692307692307693
-5079679,Ryan Puglisi,Georgia,SEC,Georgia Tech,10,11,94,8.5,1,0,80.7,13,0.9090909090909091
+5079679,Ryan Puglisi,Georgia,SEC,Georgia Tech,10,11,94,8.5,1,0,80.7,13,0.9090909090909092
 5078278,Lincoln Kienholz,Louisville,ACC,Kentucky,23,36,150,4.2,1,0,82.2,13,0.6388888888888888
 4918099,Kenny Minchey,Kentucky,SEC,Louisville,10,15,124,8.3,1,0,45.2,13,0.6666666666666666
 4915980,John Mateer,Oklahoma,SEC,Missouri,24,30,258,8.6,1,2,76.8,13,0.8
@@ -3845,7 +3845,7 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 5122887,Luke Moga,New Mexico,Mountain West,Air Force,19,26,248,9.5,3,1,24.2,13,0.7307692307692307
 4819250,AJ Bianco,Nevada,Mountain West,UNLV,16,24,162,6.8,1,1,53.0,13,0.6666666666666666
 4870607,Jackson Arnold,UNLV,Mountain West,Nevada,15,22,234,10.6,2,0,95.6,13,0.6818181818181818
-5165011,Kennedy McGill,Western Illinois,OVC,Weber State,16,37,166,4.5,0,2,,13,0.43243243243243246
+5165011,Kennedy McGill,Western Illinois,OVC,Weber State,16,37,166,4.5,0,2,,13,0.4324324324324324
 5439505,Nate Dahle,Weber State,Big Sky,Western Illinois,24,34,450,13.2,5,0,,13,0.7058823529411765
 4684502,Justin Lamson,Montana State,Big Sky,Harvard,13,20,253,12.7,2,1,,14,0.65
 5299776,Charlie Smith,Harvard,Ivy,Montana State,12,25,108,4.3,0,1,,14,0.48
@@ -3873,10 +3873,10 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 4568411,Cornelious Brown,Alabama A&M,SWAC,Prairie View A&M,17,28,201,7.2,4,0,,14,0.6071428571428571
 5169036,Gavin Rutherford,Stephen F. Austin,Southland,Lehigh,19,20,257,12.9,2,0,,14,0.95
 5303186,JT Kitna,Stephen F. Austin,Southland,Lehigh,3,8,24,3.0,0,0,,14,0.375
-5402237,Patrick Coan,Lehigh,Patriot,Stephen F. Austin,10,26,116,4.5,1,1,,14,0.38461538461538464
+5402237,Patrick Coan,Lehigh,Patriot,Stephen F. Austin,10,26,116,4.5,1,1,,14,0.3846153846153846
 5193282,JP Pickles,Mercer,Southern,North Dakota,15,19,269,14.2,3,0,,14,0.7894736842105263
 5152839,Jaylen King,Mercer,Southern,North Dakota,3,5,41,8.2,1,0,,14,0.6
-5155528,Jerry Kaminski,North Dakota,MVFC,Mercer,16,38,166,4.4,0,1,,14,0.42105263157894735
+5155528,Jerry Kaminski,North Dakota,MVFC,Mercer,16,38,166,4.4,0,1,,14,0.4210526315789473
 5225414,Ty Pennington,Northern Arizona,Big Sky,South Dakota,16,29,236,8.1,2,0,,14,0.5517241379310345
 5302115,Austyn Modrzewski,South Dakota,MVFC,Northern Arizona,16,23,184,8.0,1,0,,14,0.6956521739130435
 5439505,Nate Dahle,Weber State,Big Sky,South Dakota State,27,49,331,6.8,2,2,,14,0.5510204081632653
@@ -3888,7 +3888,7 @@ player_id,player_name,team,conference,opponent,comp,att,yds,avg,td,int,qbr,week,
 4685401,Josh Hoover,Indiana,Big Ten,UCLA,8,13,115,8.8,2,0,56.9,14,0.6153846153846154
 5092275,Ty Dieffenbach,UCLA,Big Ten,Indiana,23,44,169,3.8,1,1,62.0,14,0.5227272727272727
 5082330,John Alan Richter,Toledo,Mid-American,Buffalo,26,35,250,7.1,0,1,56.1,14,0.7428571428571429
-5222591,Jason Wright,Buffalo,Mid-American,Toledo,11,28,187,6.7,1,1,21.6,14,0.39285714285714285
+5222591,Jason Wright,Buffalo,Mid-American,Toledo,11,28,187,6.7,1,1,21.6,14,0.3928571428571428
 4870906,Arch Manning,Texas,SEC,Georgia,20,36,194,5.4,1,1,61.2,14,0.5555555555555556
 4685578,Gunner Stockton,Georgia,SEC,Texas,20,25,255,10.2,1,0,97.1,14,0.8
 5121169,Darian Mensah,Miami,ACC,Wake Forest,28,32,222,6.9,2,0,89.3,14,0.875

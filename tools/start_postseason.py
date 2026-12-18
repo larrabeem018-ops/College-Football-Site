@@ -30,7 +30,7 @@ else:
 print(f"\n=== Playoff (labelled week {week}) ===", flush=True)
 
 run("update_data.py", "--seasons", "2026", "--week", str(week), "--postseason",
-    "--skip-qb", "--skip-lines", "--skip-team-stats", "--skip-model-inputs", "--skip-player-stats")
+    "--skip-qb", "--skip-lines", "--skip-team-stats", "--skip-model-inputs", "--skip-portal", "--skip-player-stats")
 run("score_model.py", "--week", str(week))
 run("moneyline_value.py", "--week", str(week))
 run("export_web_data.py")

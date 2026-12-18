@@ -114,3 +114,8 @@ export type TProdTeam = {
 export type TransferProdFile = { season: number; players: TProd[]; teams: TProdTeam[] };
 export type PortalRow = { team: string; in: number; out: number; net: number; nIn: number; nOut: number };
 export type CompareFile = { units: Record<string, { Offense: number; Defense: number; "Special Teams": number; Total: number }>; stats: Record<string, SeasonStats>; returning: Record<string, Returning> };
+/** One FBS player in the next cycle's portal, with his stats this season at the school he's leaving. */
+export type TrackerPlayer = Omit<TProd, "to" | "offShare" | "tklShare"> & {
+  to: string | null; date: string | null; elig: string | null;
+};
+export type PortalTrackerFile = { cycle: number; statsSeason: number; opens: string; closes: string; updated: string; players: TrackerPlayer[] };

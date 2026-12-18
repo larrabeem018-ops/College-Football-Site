@@ -31,6 +31,7 @@ ROSTER_PRIOR = "data/Roster_2024.csv"     # final roster of last season
 ROSTER_CURRENT = "data/Roster_2025.csv"   # roster for the current season
 RECRUITS = "data/Recruits_2025.csv"
 DRAFT = "data/Draft_Position.csv"
+PORTAL_WINDOW = ("2027-01-04", "2027-01-13")   # NCAA window for the next portal cycle (update each year)
 PLAYER_STATS = "data/player_stats_2024.csv"   # last season's player stats
 TRANSFERS = "data/transfers_2025.csv"
 TRANSFER_STATS = "data/transfers_2025_stats.csv"
@@ -661,6 +662,39 @@ def main():
         print(f"  transfer production: no data/player_stats_{SEASON}.csv yet -- skipped")
     write("transfer_production.json", {"season": SEASON, "players": tp_players,
                                        "teams": sorted(tp_teams.values(), key=lambda r: -(r["offShare"] or 0))})
+
+    # ------------------------------------------------------------------ live portal tracker (next cycle)
+    # update_data.py -> data/portal_{SEASON+1}.csv. FBS players only, each with his production
+    # this season at the school he's leaving (matched by name + school).
+    pt_year = SEASON + 1
+    pt = read(f"data/portal_{pt_year}.csv")
+    fbs = set(teams_csv.loc[teams_csv["classification"].astype(str).str.lower() == "fbs", "school"])
+    pt_players = []
+    if pt is not None and not pt.empty:
+        pt = pt[pt["origin"].isin(fbs)]
+        lookup = {}
+        if cur_ps is not None and not cur_ps.empty and "player" in cur_ps.columns and "passYds" in cur_ps.columns:
+            for r in cur_ps.to_dict("records"):
+                lookup[(str(r["player"]).strip().lower(), r["team"])] = r
+        for r in pt.to_dict("records"):
+            first = r["firstName"] if isinstance(r.get("firstName"), str) else ""
+            last = r["lastName"] if isinstance(r.get("lastName"), str) else ""
+            name = f"{first} {last}".strip()
+            st = lookup.get((name.lower(), r["origin"]))
+            stats = {k: float(st[k]) for k in TP_STATS.values() if st is not None and st.get(k)} if st is not None else {}
+            pt_players.append({
+                "name": name, "pos": r.get("position") if isinstance(r.get("position"), str) else None,
+                "grp": pos_group(r.get("position")), "from": r["origin"],
+                "to": r["destination"] if isinstance(r.get("destination"), str) else None,
+                "date": r["transferDate"] if isinstance(r.get("transferDate"), str) else None,
+                "rating": num(r.get("rating")), "stars": num(r.get("stars")),
+                "elig": r["eligibility"] if isinstance(r.get("eligibility"), str) else None,
+                **stats, "epa": num(st.get("epa")) if st is not None else None,
+            })
+    print(f"  portal tracker: {len(pt_players)} FBS players in the {pt_year} portal")
+    write("portal_tracker.json", {"cycle": pt_year, "statsSeason": SEASON, "opens": PORTAL_WINDOW[0],
+                                  "closes": PORTAL_WINDOW[1], "players": pt_players,
+                                  "updated": datetime.now(timezone.utc).isoformat(timespec="minutes")})
 
     units_all = {}
     directory = []
