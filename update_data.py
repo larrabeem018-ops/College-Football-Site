@@ -550,6 +550,26 @@ def fetch_lines_for_season(year):
         rows.append(row)
 
     df = pd.DataFrame(rows)
+    if year == UPCOMING_SEASON and not df.empty:
+        # Playoff games go in the same file (seasonType "postseason"), labelled one week after
+        # the last regular-season week, so the picks log / site can grade them like any week.
+        try:
+            post_week = int(df["week"].max()) + 1
+            post_ids = playoff_game_ids(year)
+            post_rows = []
+            for g in get("/lines", year=year, seasonType="postseason"):
+                if g.get("id") not in post_ids or not g.get("lines"):
+                    continue
+                chosen = next((l for l in g["lines"] if l.get("provider") == "ESPN Bet"), None) or g["lines"][0]
+                row = {k: v for k, v in g.items() if k != "lines"}
+                row.update(chosen)
+                row["week"] = post_week
+                post_rows.append(row)
+            if post_rows:
+                df = pd.concat([df, pd.DataFrame(post_rows)], ignore_index=True)
+                print(f"  + {len(post_rows)} playoff games with lines (labelled week {post_week})")
+        except Exception as e:
+            print(f"  playoff lines fetch failed: {e}")
     if df.empty:
         print(f"  No lines available yet for {year} -- skipping file write for this season.")
         if skipped_no_lines:
@@ -1047,15 +1067,30 @@ def load_fbs_teams():
         return None
 
 
-def fetch_week_games(week, year=None, fbs_only=True):
+def playoff_game_ids(year):
+    """Ids of this season's College Football Playoff games (CFBD `playoff` flag, or notes naming the CFP)."""
+    games = get("/games", year=year, seasonType="postseason")
+    return {g["id"] for g in games
+            if g.get("playoff") or "college football playoff" in str(g.get("notes") or "").lower()}
+
+
+def fetch_week_games(week, year=None, fbs_only=True, postseason=False):
     """fbs_only=True (default) keeps games where at least one team is FBS --
     i.e. the normal "FBS schedule" for the week, including week-1 buy games
     against an FCS/DII opponent. Set False to pull every NCAA game (FBS
     through DIII), or filter further yourself afterward for FBS-vs-FBS only."""
     year = year or UPCOMING_SEASON
-    section(f"Week {week} schedule & opening lines ({year})")
+    section(f"Week {week} schedule & opening lines ({year})" + (" -- College Football Playoff" if postseason else ""))
     try:
-        games = get("/games", year=year, week=week, seasonType="regular")
+        if postseason:
+            games = get("/games", year=year, seasonType="postseason")
+            games = [g for g in games
+                     if g.get("playoff") or "college football playoff" in str(g.get("notes") or "").lower()]
+            # only games with both teams set (later rounds show up once the earlier round is played)
+            games = [dict(g, week=week) for g in games if g.get("homeTeam") and g.get("awayTeam")]
+            print(f"  {len(games)} playoff games with both teams set (labelled week {week})")
+        else:
+            games = get("/games", year=year, week=week, seasonType="regular")
     except RuntimeError as e:
         print(f"  games fetch failed: {e}")
         return pd.DataFrame()
@@ -1075,7 +1110,8 @@ def fetch_week_games(week, year=None, fbs_only=True):
             print(f"  filtered to FBS games: {len(sched)} of {before} (at least one team is FBS)")
 
     try:
-        lines = get("/lines", year=year, week=week, seasonType="regular")
+        lines = (get("/lines", year=year, seasonType="postseason") if postseason
+                 else get("/lines", year=year, week=week, seasonType="regular"))
     except RuntimeError as e:
         print(f"  lines fetch failed: {e}")
         lines = []
@@ -1137,6 +1173,11 @@ def main():
         "--week", type=int, default=None,
         help="also pull the schedule + opening spreads for this week of the upcoming season "
              "(e.g. --week 5), used by the Weekly Preview page",
+    )
+    parser.add_argument(
+        "--postseason", action="store_true",
+        help="with --week, pull the College Football Playoff games (labelled as that week number) "
+             "instead of a regular-season week",
     )
     parser.add_argument(
         "--all-classifications", action="store_true",
@@ -1241,7 +1282,7 @@ def main():
 
     if args.week:
         try:
-            fetch_week_games(args.week, fbs_only=not args.all_classifications)
+            fetch_week_games(args.week, fbs_only=not args.all_classifications, postseason=args.postseason)
         except Exception as e:
             print(f"  Week {args.week} schedule/lines fetch failed: {e}")
     else:

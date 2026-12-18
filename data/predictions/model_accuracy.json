@@ -1,12 +1,12 @@
 {
   "Model": {
-    "margin_MAE": 12.77,
-    "winner_pct": 74.1,
-    "games": 2745
+    "margin_MAE": 12.74,
+    "winner_pct": 74.2,
+    "games": 2972
   },
   "Vegas": {
-    "margin_MAE": 11.94,
-    "winner_pct": 76.2,
-    "games": 2745
+    "margin_MAE": 11.91,
+    "winner_pct": 76.1,
+    "games": 2972
   }
 }

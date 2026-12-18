@@ -1399,6 +1399,63 @@ gameId,week,startDate,homeTeam,awayTeam,spread,model_spread,edge,tier,pick_side,
 401866467,12.0,2026-11-19T00:00:00.000Z,Massachusetts,Akron,-3.0,-4.9,1.9,pass,home,Massachusetts,Massachusetts -3.0,live,2026-11-20 01:52 UTC
 401866468,12.0,2026-11-21T00:30:00.000Z,Toledo,Bowling Green,-16.5,-16.1,-0.4,pass,away,Bowling Green,Bowling Green +16.5,live,2026-11-20 01:52 UTC
 401866469,12.0,2026-11-19T00:30:00.000Z,Buffalo,Central Michigan,-2.5,1.0,-3.5,lean,away,Central Michigan,Central Michigan +2.5,live,2026-11-20 01:52 UTC
+401866694,12.0,2026-11-21T17:00:00.000Z,North Carolina A&T,UAlbany,7.0,8.0,-1.0,pass,away,UAlbany,UAlbany -7.0,backtest,backtest
+401866695,12.0,2026-11-21T17:00:00.000Z,Stony Brook,Hampton,-23.5,-21.8,-1.7,pass,away,Hampton,Hampton +23.5,backtest,backtest
+401866696,12.0,2026-11-21T18:20:00.000Z,Bryant,Rhode Island,-2.5,-3.0,0.5,pass,home,Bryant,Bryant -2.5,backtest,backtest
+401866697,12.0,2026-11-21T17:00:00.000Z,Campbell,Monmouth,-4.5,-1.4,-3.1,lean,away,Monmouth,Monmouth +4.5,backtest,backtest
+401866698,12.0,2026-11-21T18:00:00.000Z,Towson,Elon,-1.5,-3.7,2.2,pass,home,Towson,Towson -1.5,backtest,backtest
+401866699,12.0,2026-11-21T18:00:00.000Z,Maine,New Hampshire,3.5,0.6,2.9,pass,home,Maine,Maine +3.5,backtest,backtest
+401866700,12.0,2026-11-21T17:00:00.000Z,Merrimack,Sacred Heart,-3.0,-4.2,1.2,pass,home,Merrimack,Merrimack -3.0,backtest,backtest
+401867812,12.0,2026-11-21T18:00:00.000Z,Dartmouth,Brown,1.5,1.3,0.2,pass,home,Dartmouth,Dartmouth +1.5,backtest,backtest
+401867825,12.0,2026-11-21T17:00:00.000Z,Columbia,Cornell,6.5,6.5,0.0,pass,home,Columbia,Columbia +6.5,backtest,backtest
+401867844,12.0,2026-11-21T20:30:00.000Z,Harvard,Yale,-7.0,-5.1,-1.9,pass,away,Yale,Yale +7.0,backtest,backtest
+401867854,12.0,2026-11-21T18:00:00.000Z,Illinois State,South Dakota,2.5,0.2,2.3,pass,home,Illinois State,Illinois State +2.5,backtest,backtest
+401867864,12.0,2026-11-21T20:00:00.000Z,South Dakota State,Indiana State,-35.5,-31.4,-4.1,lean,away,Indiana State,Indiana State +35.5,backtest,backtest
+401867873,12.0,2026-11-21T19:00:00.000Z,Murray State,Northern Iowa,10.0,4.2,5.8,lean,home,Murray State,Murray State +10.0,backtest,backtest
+401867881,12.0,2026-11-21T19:00:00.000Z,North Dakota,Southern Illinois,-16.5,-15.2,-1.3,pass,away,Southern Illinois,Southern Illinois +16.5,backtest,backtest
+401867906,12.0,2026-11-21T17:00:00.000Z,Central Connecticut,Duquesne,-7.0,-5.9,-1.1,pass,away,Duquesne,Duquesne +7.0,backtest,backtest
+401867915,12.0,2026-11-21T17:00:00.000Z,Robert Morris,Long Island University,-1.5,-1.4,-0.1,pass,away,Long Island University,Long Island University +1.5,backtest,backtest
+401867927,12.0,2026-11-21T17:00:00.000Z,Stonehill,Wagner,-8.5,-6.8,-1.7,pass,away,Wagner,Wagner +8.5,backtest,backtest
+401867959,12.0,2026-11-21T18:30:00.000Z,South Carolina State,Delaware State,-15.5,-17.4,1.9,pass,home,South Carolina State,South Carolina State -15.5,backtest,backtest
+401867965,12.0,2026-11-21T17:00:00.000Z,Norfolk State,Howard,-3.5,-7.2,3.7,fav_value,home,Norfolk State,Norfolk State -3.5,backtest,backtest
+401867971,12.0,2026-11-21T19:00:00.000Z,North Carolina Central,Morgan State,-7.0,-6.9,-0.1,pass,away,Morgan State,Morgan State +7.0,backtest,backtest
+401867998,12.0,2026-11-21T18:00:00.000Z,Bucknell,Colgate,14.5,16.3,-1.8,pass,away,Colgate,Colgate -14.5,backtest,backtest
+401868015,12.0,2026-11-21T17:00:00.000Z,Holy Cross,Fordham,-8.5,-1.9,-6.6,lean,away,Fordham,Fordham +8.5,backtest,backtest
+401868021,12.0,2026-11-21T18:00:00.000Z,Villanova,Georgetown,-18.5,-16.6,-1.9,pass,away,Georgetown,Georgetown +18.5,backtest,backtest
+401868032,12.0,2026-11-21T17:30:00.000Z,Lafayette,Lehigh,13.5,12.7,0.8,pass,home,Lafayette,Lafayette +13.5,backtest,backtest
+401868039,12.0,2026-11-21T17:00:00.000Z,Richmond,William & Mary,-7.0,-7.9,0.9,pass,home,Richmond,Richmond -7.0,backtest,backtest
+401868059,12.0,2026-11-21T19:00:00.000Z,Abilene Christian,Eastern Kentucky,-15.5,-14.3,-1.2,pass,away,Eastern Kentucky,Eastern Kentucky +15.5,backtest,backtest
+401868069,12.0,2026-11-21T22:00:00.000Z,Central Arkansas,Austin Peay,11.5,6.5,5.0,lean,home,Central Arkansas,Central Arkansas +11.5,backtest,backtest
+401868083,12.0,2026-11-21T21:00:00.000Z,UC Davis,Cal Poly,-12.5,-8.0,-4.5,lean,away,Cal Poly,Cal Poly +12.5,backtest,backtest
+401868092,12.0,2026-11-21T21:00:00.000Z,Eastern Washington,Portland State,-7.0,-4.9,-2.1,pass,away,Portland State,Portland State +7.0,backtest,backtest
+401868100,12.0,2026-11-21T23:00:00.000Z,Idaho State,Idaho,-3.0,-1.9,-1.1,pass,away,Idaho,Idaho +3.0,backtest,backtest
+401868117,12.0,2026-11-21T19:00:00.000Z,Montana State,Montana,-9.5,-9.1,-0.4,pass,away,Montana,Montana +9.5,backtest,backtest
+401868128,12.0,2026-11-21T21:00:00.000Z,Northern Arizona,Northern Colorado,-13.5,-9.4,-4.1,lean,away,Northern Colorado,Northern Colorado +13.5,backtest,backtest
+401868167,12.0,2026-11-21T20:00:00.000Z,Weber State,Utah Tech,-17.5,-11.2,-6.3,lean,away,Utah Tech,Utah Tech +17.5,backtest,backtest
+401868178,12.0,2026-11-21T18:00:00.000Z,Eastern Illinois,Charleston Southern,-1.5,1.7,-3.2,lean,away,Charleston Southern,Charleston Southern +1.5,backtest,backtest
+401868193,12.0,2026-11-21T18:30:00.000Z,Gardner-Webb,Tennessee State,-12.5,-13.9,1.4,pass,home,Gardner-Webb,Gardner-Webb -12.5,backtest,backtest
+401868203,12.0,2026-11-21T19:00:00.000Z,Southeast Missouri State,UT Martin,-7.5,-7.0,-0.5,pass,away,UT Martin,UT Martin +7.5,backtest,backtest
+401868208,12.0,2026-11-21T20:00:00.000Z,Lindenwood,Western Illinois,7.0,10.2,-3.2,fav_value,away,Western Illinois,Western Illinois -7.0,backtest,backtest
+401868218,12.0,2026-11-21T18:00:00.000Z,Butler,Morehead State,-25.5,-22.2,-3.3,lean,away,Morehead State,Morehead State +25.5,backtest,backtest
+401868226,12.0,2026-11-21T18:00:00.000Z,Davidson,Marist,12.5,11.2,1.3,pass,home,Davidson,Davidson +12.5,backtest,backtest
+401868234,12.0,2026-11-21T21:00:00.000Z,North Alabama,Tarleton State,10.0,5.9,4.1,lean,home,North Alabama,North Alabama +10.0,backtest,backtest
+401868244,12.0,2026-11-21T19:00:00.000Z,West Georgia,West Florida,9.5,11.0,-1.5,pass,away,West Florida,West Florida -9.5,backtest,backtest
+401868253,12.0,2026-11-21T18:00:00.000Z,Presbyterian,Dayton,14.5,7.7,6.8,lean,home,Presbyterian,Presbyterian +14.5,backtest,backtest
+401868283,12.0,2026-11-21T19:00:00.000Z,Valparaiso,St. Thomas (MN),10.0,6.1,3.9,lean,home,Valparaiso,Valparaiso +10.0,backtest,backtest
+401868287,12.0,2026-11-22T01:00:00.000Z,San Diego,Stetson,-20.5,-15.9,-4.6,lean,away,Stetson,Stetson +20.5,backtest,backtest
+401868294,12.0,2026-11-21T22:00:00.000Z,Houston Christian,UT Rio Grande Valley,3.5,1.3,2.2,pass,home,Houston Christian,Houston Christian +3.5,backtest,backtest
+401868304,12.0,2026-11-21T18:00:00.000Z,Mississippi Valley State,Alabama A&M,21.0,21.6,-0.6,pass,away,Alabama A&M,Alabama A&M -21.0,backtest,backtest
+401868314,12.0,2026-11-20T00:00:00.000Z,Stephen F. Austin,Northwestern State,-44.5,-37.6,-6.9,lean,away,Northwestern State,Northwestern State +44.5,backtest,backtest
+401868323,12.0,2026-11-20T00:00:00.000Z,Nicholls,SE Louisiana,11.5,8.2,3.3,lean,home,Nicholls,Nicholls +11.5,backtest,backtest
+401868352,12.0,2026-11-21T20:00:00.000Z,Mercer,East Tennessee State,-6.5,-6.4,-0.1,pass,away,East Tennessee State,East Tennessee State +6.5,backtest,backtest
+401868353,12.0,2026-11-21T20:00:00.000Z,Alabama State,Prairie View A&M,-1.5,1.9,-3.4,lean,away,Prairie View A&M,Prairie View A&M +1.5,backtest,backtest
+401868365,12.0,2026-11-21T20:00:00.000Z,Alcorn State,Jackson State,4.5,-0.7,5.2,lean,home,Alcorn State,Alcorn State +4.5,backtest,backtest
+401868380,12.0,2026-11-21T17:00:00.000Z,VMI,Furman,20.5,21.6,-1.1,pass,away,Furman,Furman -20.5,backtest,backtest
+401868396,12.0,2026-11-21T18:00:00.000Z,Western Carolina,The Citadel,-14.5,-7.5,-7.0,lean,away,The Citadel,The Citadel +14.5,backtest,backtest
+401868941,12.0,2026-11-21T20:00:00.000Z,Texas Southern,Arkansas-Pine Bluff,7.0,5.8,1.2,pass,home,Texas Southern,Texas Southern +7.0,backtest,backtest
+401868947,12.0,2026-11-21T20:30:00.000Z,Bethune-Cookman,Florida A&M,-1.5,-4.1,2.6,pass,home,Bethune-Cookman,Bethune-Cookman -1.5,backtest,backtest
+401869141,12.0,2026-11-22T00:00:00.000Z,McNeese,Lamar,14.0,13.4,0.6,pass,home,McNeese,McNeese +14.0,backtest,backtest
+401869149,12.0,2026-11-21T21:00:00.000Z,East Texas A&M,Incarnate Word,14.0,13.0,1.0,pass,home,East Texas A&M,East Texas A&M +14.0,backtest,backtest
 401869929,12.0,2026-11-21T19:30:00.000Z,App State,UL Monroe,-13.5,-10.0,-3.5,lean,away,UL Monroe,UL Monroe +13.5,live,2026-11-20 01:52 UTC
 401869938,12.0,2026-11-22T00:00:00.000Z,Louisiana Tech,Arkansas State,-14.0,-12.9,-1.1,pass,away,Arkansas State,Arkansas State +14.0,live,2026-11-20 01:52 UTC
 401869946,12.0,2026-11-21T20:00:00.000Z,Louisiana,Coastal Carolina,-10.5,-9.2,-1.3,pass,away,Coastal Carolina,Coastal Carolina +10.5,live,2026-11-20 01:52 UTC
@@ -1410,3 +1467,112 @@ gameId,week,startDate,homeTeam,awayTeam,spread,model_spread,edge,tier,pick_side,
 401871080,12.0,2026-11-21T18:00:00.000Z,Liberty,Western Kentucky,-17.5,-16.5,-1.0,pass,away,Western Kentucky,Western Kentucky +17.5,live,2026-11-20 01:52 UTC
 401871081,12.0,2026-11-21T19:00:00.000Z,Sam Houston,Middle Tennessee,6.0,3.6,2.4,pass,home,Sam Houston,Sam Houston +6.0,live,2026-11-20 01:52 UTC
 401871101,12.0,2026-11-21T21:00:00.000Z,Southern Miss,South Alabama,4.0,4.1,-0.1,pass,away,South Alabama,South Alabama -4.0,live,2026-11-20 01:52 UTC
+401872619,12.0,2026-11-21T17:00:00.000Z,Princeton,Pennsylvania,-5.5,-0.4,-5.1,lean,away,Pennsylvania,Pennsylvania +5.5,backtest,backtest
+401872643,12.0,2026-11-21T17:00:00.000Z,Mercyhurst,New Haven,-3.0,-1.9,-1.1,pass,away,New Haven,New Haven +3.0,backtest,backtest
+401891330,12.0,2026-11-21T19:00:00.000Z,Southern Utah,Chicago State,-33.5,-17.5,-16.0,big_gap,away,Chicago State,Chicago State +33.5,backtest,backtest
+401856756,13.0,2026-11-28T00:30:00.000Z,Texas A&M,Texas,10.0,12.5,-2.5,pass,away,Texas,Texas -10.0,backtest,backtest
+401856757,13.0,2026-11-29T00:30:00.000Z,Alabama,Auburn,-12.5,-10.7,-1.8,pass,away,Auburn,Auburn +12.5,backtest,backtest
+401856758,13.0,2026-11-28T17:45:00.000Z,Arkansas,LSU,14.5,14.7,-0.2,pass,away,LSU,LSU -14.5,backtest,backtest
+401856759,13.0,2026-11-27T20:30:00.000Z,Florida State,Florida,6.5,0.0,6.5,lean,home,Florida State,Florida State +6.5,backtest,backtest
+401856760,13.0,2026-11-28T20:30:00.000Z,Georgia,Georgia Tech,-37.5,-31.0,-6.5,lean,away,Georgia Tech,Georgia Tech +37.5,backtest,backtest
+401856761,13.0,2026-11-28T17:00:00.000Z,Kentucky,Louisville,3.0,3.5,-0.5,pass,away,Louisville,Louisville -3.0,backtest,backtest
+401856762,13.0,2026-11-27T17:00:00.000Z,Ole Miss,Mississippi State,-17.5,-11.4,-6.1,lean,away,Mississippi State,Mississippi State +17.5,backtest,backtest
+401856763,13.0,2026-11-28T21:15:00.000Z,Missouri,Oklahoma,1.5,2.0,-0.5,pass,away,Oklahoma,Oklahoma -1.5,backtest,backtest
+401856764,13.0,2026-11-28T20:00:00.000Z,Clemson,South Carolina,7.0,-2.1,9.1,lean,home,Clemson,Clemson +7.0,backtest,backtest
+401856765,13.0,2026-11-29T00:00:00.000Z,Vanderbilt,Tennessee,14.0,14.0,-0.0,pass,away,Tennessee,Tennessee -14.0,backtest,backtest
+401856873,13.0,2026-11-29T02:00:00.000Z,Arizona,Arizona State,-9.5,-6.4,-3.1,lean,away,Arizona State,Arizona State +9.5,backtest,backtest
+401856874,13.0,2026-11-29T02:30:00.000Z,Houston,Baylor,-3.5,-3.0,-0.5,pass,away,Baylor,Baylor +3.5,backtest,backtest
+401856875,13.0,2026-11-28T19:00:00.000Z,Colorado,UCF,-2.5,2.2,-4.7,lean,away,UCF,UCF +2.5,backtest,backtest
+401856876,13.0,2026-11-28T20:30:00.000Z,BYU,Cincinnati,-17.5,-12.8,-4.7,lean,away,Cincinnati,Cincinnati +17.5,backtest,backtest
+401856877,13.0,2026-11-28T23:15:00.000Z,Oklahoma State,Kansas,-6.0,-4.6,-1.4,pass,away,Kansas,Kansas +6.0,backtest,backtest
+401856878,13.0,2026-11-28T19:00:00.000Z,Iowa State,Kansas State,-6.0,-0.6,-5.4,lean,away,Kansas State,Kansas State +6.0,backtest,backtest
+401856879,13.0,2026-11-27T01:00:00.000Z,Texas Tech,TCU,-13.5,-7.6,-5.9,lean,away,TCU,TCU +13.5,backtest,backtest
+401856880,13.0,2026-11-28T02:00:00.000Z,Utah,West Virginia,-24.5,-18.4,-6.1,lean,away,West Virginia,West Virginia +24.5,backtest,backtest
+401858311,13.0,2026-11-28T17:00:00.000Z,Miami,Boston College,-24.5,-23.4,-1.1,pass,away,Boston College,Boston College +24.5,backtest,backtest
+401858312,13.0,2026-11-28T20:30:00.000Z,Wake Forest,Duke,-14.0,-14.7,0.7,pass,home,Wake Forest,Wake Forest -14.0,backtest,backtest
+401858313,13.0,2026-11-28T17:00:00.000Z,North Carolina,NC State,-6.0,-5.0,-1.0,pass,away,NC State,NC State +6.0,backtest,backtest
+401858314,13.0,2026-11-28T17:00:00.000Z,Syracuse,Notre Dame,24.5,15.4,9.1,lean,home,Syracuse,Syracuse +24.5,backtest,backtest
+401858315,13.0,2026-11-29T00:30:00.000Z,California,Pittsburgh,10.0,11.5,-1.5,pass,away,Pittsburgh,Pittsburgh -10.0,backtest,backtest
+401858316,13.0,2026-11-28T20:30:00.000Z,Stanford,SMU,7.0,9.1,-2.1,pass,away,SMU,SMU -7.0,backtest,backtest
+401858317,13.0,2026-11-28T20:00:00.000Z,Virginia Tech,Virginia,-1.5,3.9,-5.4,lean,away,Virginia,Virginia +1.5,backtest,backtest
+401858536,13.0,2026-11-27T17:08:00.000Z,Iowa,Nebraska,-3.5,-0.9,-2.6,pass,away,Nebraska,Nebraska +3.5,backtest,backtest
+401858537,13.0,2026-11-28T17:30:00.000Z,Northwestern,Illinois,-5.5,-4.1,-1.4,pass,away,Illinois,Illinois +5.5,backtest,backtest
+401858538,13.0,2026-11-29T00:00:00.000Z,Indiana,Purdue,-23.5,-18.9,-4.6,lean,away,Purdue,Purdue +23.5,backtest,backtest
+401858539,13.0,2026-11-28T20:30:00.000Z,Maryland,Penn State,9.5,7.8,1.7,pass,home,Maryland,Maryland +9.5,backtest,backtest
+401858540,13.0,2026-11-28T17:00:00.000Z,Ohio State,Michigan,-10.0,-14.4,4.4,fav_value,home,Ohio State,Ohio State -10.0,backtest,backtest
+401858541,13.0,2026-11-29T00:30:00.000Z,Oregon,Washington,-13.5,-13.1,-0.4,pass,away,Washington,Washington +13.5,backtest,backtest
+401858542,13.0,2026-11-28T21:15:00.000Z,Rutgers,Michigan State,2.5,5.5,-3.0,pass,away,Michigan State,Michigan State -2.5,backtest,backtest
+401858543,13.0,2026-11-28T20:30:00.000Z,UCLA,USC,4.0,-3.7,7.7,lean,home,UCLA,UCLA +4.0,backtest,backtest
+401858544,13.0,2026-11-28T00:30:00.000Z,Wisconsin,Minnesota,-8.5,-9.6,1.1,pass,home,Wisconsin,Wisconsin -8.5,backtest,backtest
+401860926,13.0,2026-11-28T23:00:00.000Z,Colorado State,Boise State,21.5,20.4,1.1,pass,home,Colorado State,Colorado State +21.5,backtest,backtest
+401860927,13.0,2026-11-29T03:00:00.000Z,Fresno State,Oregon State,-1.5,5.6,-7.1,lean,away,Oregon State,Oregon State +1.5,backtest,backtest
+401860928,13.0,2026-11-29T02:30:00.000Z,Utah State,Texas State,7.0,11.9,-4.9,fav_value,away,Texas State,Texas State -7.0,backtest,backtest
+401860929,13.0,2026-11-28T23:30:00.000Z,Washington State,San Diego State,-3.5,-4.4,0.9,pass,home,Washington State,Washington State -3.5,backtest,backtest
+401861969,13.0,2026-11-28T17:00:00.000Z,Wyoming,UConn,3.5,0.6,2.9,pass,home,Wyoming,Wyoming +3.5,backtest,backtest
+401862837,13.0,2026-11-28T18:00:00.000Z,East Carolina,Florida Atlantic,-3.0,0.9,-3.9,lean,away,Florida Atlantic,Florida Atlantic +3.0,backtest,backtest
+401862838,13.0,2026-11-27T20:30:00.000Z,Memphis,Temple,-19.0,-17.8,-1.2,pass,away,Temple,Temple +19.0,backtest,backtest
+401862839,13.0,2026-11-28T20:30:00.000Z,South Florida,Tulane,-7.0,-6.2,-0.8,pass,away,Tulane,Tulane +7.0,backtest,backtest
+401862840,13.0,2026-11-27T17:00:00.000Z,UTSA,Tulsa,1.0,3.1,-2.1,pass,away,Tulsa,Tulsa -1.0,backtest,backtest
+401862841,13.0,2026-11-28T19:00:00.000Z,Rice,Army,4.5,7.0,-2.5,pass,away,Army,Army -4.5,backtest,backtest
+401862842,13.0,2026-11-28T17:00:00.000Z,Charlotte,Navy,16.5,17.7,-1.2,pass,away,Navy,Navy -16.5,backtest,backtest
+401862843,13.0,2026-11-28T21:00:00.000Z,North Texas,UAB,-3.0,-8.7,5.7,lean,home,North Texas,North Texas -3.0,backtest,backtest
+401864546,13.0,2026-11-27T21:30:00.000Z,New Mexico,Air Force,-7.0,-3.3,-3.7,lean,away,Air Force,Air Force +7.0,backtest,backtest
+401864547,13.0,2026-11-29T04:00:00.000Z,Hawai'i,Sacramento State,-13.5,-17.0,3.5,fav_value,home,Hawai'i,Hawai'i -13.5,backtest,backtest
+401864548,13.0,2026-11-29T02:00:00.000Z,UNLV,Nevada,-3.5,-2.7,-0.8,pass,away,Nevada,Nevada +3.5,backtest,backtest
+401864549,13.0,2026-11-27T20:30:00.000Z,San José State,North Dakota State,10.5,11.0,-0.5,pass,away,North Dakota State,North Dakota State -10.5,backtest,backtest
+401864550,13.0,2026-11-28T20:30:00.000Z,Northern Illinois,UTEP,-5.5,-6.4,0.9,pass,home,Northern Illinois,Northern Illinois -5.5,backtest,backtest
+401866470,13.0,2026-11-25T00:00:00.000Z,Eastern Michigan,Kent State,-7.0,-5.0,-2.0,pass,away,Kent State,Kent State +7.0,backtest,backtest
+401866471,13.0,2026-11-25T00:00:00.000Z,Western Michigan,Miami (OH),-4.5,-3.4,-1.1,pass,away,Miami (OH),Miami (OH) +4.5,backtest,backtest
+401866472,13.0,2026-11-27T17:00:00.000Z,Akron,Buffalo,7.5,5.7,1.8,pass,home,Akron,Akron +7.5,backtest,backtest
+401866473,13.0,2026-11-27T17:00:00.000Z,Ohio,Toledo,3.5,5.4,-1.9,pass,away,Toledo,Toledo -3.5,backtest,backtest
+401866474,13.0,2026-11-28T17:00:00.000Z,Ball State,Central Michigan,3.5,4.6,-1.1,pass,away,Central Michigan,Central Michigan -3.5,backtest,backtest
+401866475,13.0,2026-11-28T20:30:00.000Z,Bowling Green,Massachusetts,-4.0,0.8,-4.8,lean,away,Massachusetts,Massachusetts +4.0,backtest,backtest
+401868957,13.0,2026-11-28T19:00:00.000Z,Southern,Grambling,-2.5,-2.4,-0.1,pass,away,Grambling,Grambling +2.5,backtest,backtest
+401869930,13.0,2026-11-27T20:00:00.000Z,South Alabama,App State,-3.5,-1.5,-2.0,pass,away,App State,App State +3.5,backtest,backtest
+401869939,13.0,2026-11-28T20:00:00.000Z,Arkansas State,Troy,-3.5,-2.8,-0.7,pass,away,Troy,Troy +3.5,backtest,backtest
+401869947,13.0,2026-11-28T19:00:00.000Z,James Madison,Coastal Carolina,-17.0,-13.9,-3.1,lean,away,Coastal Carolina,Coastal Carolina +17.0,backtest,backtest
+401869954,13.0,2026-11-28T17:00:00.000Z,Georgia Southern,Louisiana Tech,-1.0,-1.0,0.0,pass,home,Georgia Southern,Georgia Southern -1.0,backtest,backtest
+401869959,13.0,2026-11-28T19:00:00.000Z,Georgia State,Louisiana,4.5,1.0,3.5,lean,home,Georgia State,Georgia State +4.5,backtest,backtest
+401870804,13.0,2026-11-28T18:00:00.000Z,Western Kentucky,Kennesaw State,3.5,3.5,0.0,pass,home,Western Kentucky,Western Kentucky +3.5,backtest,backtest
+401871062,13.0,2026-11-28T20:30:00.000Z,Delaware,Jacksonville State,-3.0,1.9,-4.9,lean,away,Jacksonville State,Jacksonville State +3.0,backtest,backtest
+401871063,13.0,2026-11-28T19:00:00.000Z,Missouri State,Liberty,20.0,17.2,2.8,pass,home,Missouri State,Missouri State +20.0,backtest,backtest
+401871082,13.0,2026-11-28T19:00:00.000Z,Florida International,Sam Houston,-12.5,-8.5,-4.0,lean,away,Sam Houston,Sam Houston +12.5,backtest,backtest
+401871083,13.0,2026-11-28T19:00:00.000Z,Middle Tennessee,New Mexico State,-3.0,-2.4,-0.6,pass,away,New Mexico State,New Mexico State +3.0,backtest,backtest
+401871102,13.0,2026-11-28T18:00:00.000Z,UL Monroe,Marshall,7.0,3.2,3.8,lean,home,UL Monroe,UL Monroe +7.0,backtest,backtest
+401871103,13.0,2026-11-28T18:00:00.000Z,Old Dominion,Southern Miss,-3.5,-4.9,1.4,pass,home,Old Dominion,Old Dominion -3.5,backtest,backtest
+401934095,13.0,2026-11-28T17:00:00.000Z,Monmouth,Harvard,3.5,-0.9,4.4,lean,home,Monmouth,Monmouth +3.5,backtest,backtest
+401934096,13.0,2026-11-28T18:00:00.000Z,North Dakota,Idaho State,-12.5,-13.0,0.5,pass,home,North Dakota,North Dakota -12.5,backtest,backtest
+401934097,13.0,2026-11-28T17:00:00.000Z,Lehigh,UAlbany,-5.5,-5.6,0.1,pass,home,Lehigh,Lehigh -5.5,backtest,backtest
+401934098,13.0,2026-11-28T21:00:00.000Z,Austin Peay,Illinois State,-3.0,-4.7,1.7,pass,home,Austin Peay,Austin Peay -3.0,backtest,backtest
+401934099,13.0,2026-11-28T20:00:00.000Z,Weber State,Western Illinois,-3.0,5.5,-8.5,lean,away,Western Illinois,Western Illinois +3.0,backtest,backtest
+401934100,13.0,2026-11-28T19:00:00.000Z,Tennessee Tech,Dayton,-23.5,-19.1,-4.4,lean,away,Dayton,Dayton +23.5,backtest,backtest
+401934101,13.0,2026-11-28T21:00:00.000Z,Northern Arizona,Long Island University,-24.5,-16.6,-7.9,lean,away,Long Island University,Long Island University +24.5,backtest,backtest
+401934102,13.0,2026-11-29T01:00:00.000Z,Montana,Incarnate Word,-7.5,1.8,-9.3,lean,away,Incarnate Word,Incarnate Word +7.5,backtest,backtest
+401858318,14.0,2026-12-05T17:00:00.000Z,Miami,Wake Forest,-3.0,0.9,-3.9,lean,away,Wake Forest,Wake Forest +3.0,backtest,backtest
+401869532,14.0,2026-12-06T01:00:00.000Z,UTSA,North Texas,-4.5,1.5,-6.0,lean,away,North Texas,North Texas +4.5,backtest,backtest
+401869533,14.0,2026-12-05T01:00:00.000Z,Utah,Texas Tech,-1.5,-5.3,3.8,lean,home,Utah,Utah -1.5,backtest,backtest
+401869534,14.0,2026-12-06T01:00:00.000Z,Indiana,UCLA,-14.0,-6.7,-7.3,lean,away,UCLA,UCLA +14.0,backtest,backtest
+401869535,14.0,2026-12-04T23:00:00.000Z,Liberty,Jacksonville State,-12.0,-11.0,-1.0,pass,away,Jacksonville State,Jacksonville State +12.0,backtest,backtest
+401869536,14.0,2026-12-05T17:00:00.000Z,Buffalo,Toledo,8.0,8.6,-0.6,pass,away,Toledo,Toledo -8.0,backtest,backtest
+401869542,14.0,2026-12-05T01:00:00.000Z,Boise State,San Diego State,-17.5,-14.0,-3.5,lean,away,San Diego State,San Diego State +17.5,backtest,backtest
+401869545,14.0,2026-12-05T21:00:00.000Z,Georgia,Texas,-7.5,-9.3,1.8,pass,home,Georgia,Georgia -7.5,backtest,backtest
+401869546,14.0,2026-12-05T00:00:00.000Z,Georgia Southern,Louisiana Tech,-3.5,-5.9,2.4,pass,home,Georgia Southern,Georgia Southern -3.5,backtest,backtest
+401872642,14.0,2026-12-05T19:00:00.000Z,Prairie View A&M,Alabama A&M,-1.5,0.8,-2.3,pass,away,Alabama A&M,Alabama A&M +1.5,backtest,backtest
+401874049,14.0,2026-12-05T02:00:00.000Z,New Mexico,North Dakota State,-9.5,-8.0,-1.5,pass,away,North Dakota State,North Dakota State +9.5,backtest,backtest
+401934103,14.0,2026-12-06T03:00:00.000Z,South Dakota,Northern Arizona,-7.5,-9.2,1.7,pass,home,South Dakota,South Dakota -7.5,backtest,backtest
+401934104,14.0,2026-12-05T17:00:00.000Z,Mercer,North Dakota,6.5,-0.7,7.2,lean,home,Mercer,Mercer +6.5,backtest,backtest
+401934105,14.0,2026-12-05T20:00:00.000Z,Montana State,Harvard,-20.5,-14.4,-6.1,lean,away,Harvard,Harvard +20.5,backtest,backtest
+401934106,14.0,2026-12-05T21:00:00.000Z,Tarleton State,Montana,-7.0,-9.1,2.1,pass,home,Tarleton State,Tarleton State -7.0,backtest,backtest
+401934107,14.0,2026-12-05T20:00:00.000Z,South Dakota State,Weber State,-20.5,-20.3,-0.2,pass,away,Weber State,Weber State +20.5,backtest,backtest
+401934108,14.0,2026-12-05T19:00:00.000Z,Lamar,Austin Peay,1.5,-7.3,8.8,lean,home,Lamar,Lamar +1.5,backtest,backtest
+401934109,14.0,2026-12-05T19:00:00.000Z,Stephen F. Austin,Lehigh,-17.5,-20.5,3.0,lean,home,Stephen F. Austin,Stephen F. Austin -17.5,backtest,backtest
+401934110,14.0,2026-12-05T17:00:00.000Z,Youngstown State,Tennessee Tech,-12.5,-11.3,-1.2,pass,away,Tennessee Tech,Tennessee Tech +12.5,backtest,backtest
+401862844,15.0,2026-12-12T20:00:00.000Z,Army,Navy,3.0,-0.5,3.5,lean,home,Army,Army +3.0,backtest,backtest
+401934111,15.0,2026-12-12T02:00:00.000Z,Montana State,Mercer,-17.5,-14.0,-3.5,lean,away,Mercer,Mercer +17.5,backtest,backtest
+401934112,15.0,2026-12-12T17:00:00.000Z,South Dakota State,Youngstown State,-11.5,-8.2,-3.3,lean,away,Youngstown State,Youngstown State +11.5,backtest,backtest
+401934113,15.0,2026-12-13T00:45:00.000Z,Tarleton State,South Dakota,-7.0,-9.8,2.8,pass,home,Tarleton State,Tarleton State -7.0,backtest,backtest
+401934114,15.0,2026-12-12T20:00:00.000Z,Stephen F. Austin,Austin Peay,-12.5,-18.2,5.7,fav_value,home,Stephen F. Austin,Stephen F. Austin -12.5,backtest,backtest
+401874295,16.0,2026-12-19T01:00:00.000Z,BYU,Indiana,1.5,-4.9,6.4,lean,home,BYU,BYU +1.5,live,2026-12-18 02:04 UTC
+401874296,16.0,2026-12-19T17:00:00.000Z,Tennessee,Iowa,-4.0,-6.4,2.4,pass,home,Tennessee,Tennessee -4.0,live,2026-12-18 02:04 UTC
+401874297,16.0,2026-12-19T20:30:00.000Z,Texas,Boise State,-18.5,-14.7,-3.8,lean,away,Boise State,Boise State +18.5,live,2026-12-18 02:04 UTC
+401874298,16.0,2026-12-20T00:30:00.000Z,Miami,Texas Tech,-8.5,-13.0,4.5,fav_value,home,Miami,Miami -8.5,live,2026-12-18 02:04 UTC

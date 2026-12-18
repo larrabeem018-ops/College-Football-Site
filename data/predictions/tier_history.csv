@@ -1,6 +1,6 @@
 tier,label,wins,losses,pushes,win_pct,units,by_season,description
-fav_value,Model backs the favorite,102,92,1,52.6,0.7,"{""2025"": [66, 51], ""2026"": [36, 41]}",The model thinks a 3.5-14 point favorite should be favored by at least 3 more points.
-big_gap,Big disagreement,156,124,2,55.7,17.8,"{""2025"": [108, 80], ""2026"": [48, 44]}",The model's line is 10+ points away from Vegas.
-lean,Lean,529,486,10,52.1,-5.1,"{""2025"": [246, 241], ""2026"": [283, 245]}",The model and Vegas disagree by 3-10 points.
-pass,No edge,612,626,9,49.4,-69.6,"{""2025"": [309, 296], ""2026"": [303, 330]}",The model and Vegas are within 3 points of each other.
-all_3plus,All picks (3+ pt gap),787,702,13,52.9,13.5,"{""2025"": [420, 372], ""2026"": [367, 330]}",Every game where the model and Vegas differ by 3+ points.
+fav_value,Model backs the favorite,109,100,1,52.2,-0.9,"{""2025"": [68, 54], ""2026"": [41, 46]}",The model thinks a 3.5-14 point favorite should be favored by at least 3 more points.
+big_gap,Big disagreement,157,124,2,55.9,18.7,"{""2025"": [109, 79], ""2026"": [48, 45]}",The model's line is 10+ points away from Vegas.
+lean,Lean,565,523,10,51.9,-9.4,"{""2025"": [241, 232], ""2026"": [324, 291]}",The model and Vegas disagree by 3-10 points.
+pass,No edge,662,712,11,48.2,-110.2,"{""2025"": [296, 318], ""2026"": [366, 394]}",The model and Vegas are within 3 points of each other.
+all_3plus,All picks (3+ pt gap),831,747,13,52.7,8.5,"{""2025"": [418, 365], ""2026"": [413, 382]}",Every game where the model and Vegas differ by 3+ points.

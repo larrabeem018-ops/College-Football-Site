@@ -2809,18 +2809,172 @@ gameId,week,team,conference,opponent,homeAway,points,totalYards,rushingYards,net
 401866689,11,Rhode Island,Coastal Athletic,Towson,home,16,288.0,175.0,113.0,48.0,25.0,4.0,18.0,2.0
 401868286,11,Valparaiso,Pioneer,Stetson,away,34,457.0,154.0,303.0,35.0,43.0,7.0,16.0,1.0
 401868286,11,Stetson,Pioneer,Valparaiso,home,31,410.0,104.0,306.0,29.0,24.0,2.0,11.0,0.0
+401867844,12,Yale,Ivy,Harvard,away,20,281.0,151.0,130.0,45.0,24.0,7.0,14.0,1.0
+401867844,12,Harvard,Ivy,Yale,home,17,367.0,273.0,94.0,36.0,28.0,8.0,14.0,4.0
+401868100,12,Idaho State,Big Sky,Idaho,home,19,320.0,73.0,247.0,29.0,44.0,7.0,16.0,0.0
+401868100,12,Idaho,Big Sky,Idaho State,away,5,279.0,130.0,149.0,33.0,39.0,6.0,16.0,2.0
+401869938,12,Arkansas State,Sun Belt,Louisiana Tech,away,3,235.0,26.0,209.0,28.0,28.0,3.0,13.0,2.0
+401869938,12,Louisiana Tech,Sun Belt,Arkansas State,home,48,488.0,169.0,319.0,36.0,28.0,8.0,12.0,0.0
+401856870,12,Arizona State,Big 12,Oklahoma State,home,27,352.0,120.0,232.0,37.0,29.0,3.0,15.0,1.0
+401856870,12,Oklahoma State,Big 12,Arizona State,away,30,408.0,114.0,294.0,33.0,40.0,4.0,12.0,1.0
+401856865,12,Arizona,Big 12,Kansas State,away,35,409.0,86.0,323.0,31.0,42.0,7.0,17.0,2.0
+401856865,12,Kansas State,Big 12,Arizona,home,28,349.0,239.0,110.0,49.0,15.0,3.0,13.0,1.0
+401856871,12,Texas Tech,Big 12,Baylor,away,20,402.0,231.0,171.0,51.0,16.0,3.0,13.0,3.0
+401856871,12,Baylor,Big 12,Texas Tech,home,10,267.0,31.0,236.0,22.0,48.0,4.0,18.0,0.0
 401856869,12,UCF,Big 12,Iowa State,home,48,460.0,205.0,255.0,42.0,27.0,7.0,12.0,0.0
 401856869,12,Iowa State,Big 12,UCF,away,17,298.0,189.0,109.0,34.0,23.0,1.0,10.0,4.0
+401856866,12,BYU,Big 12,Kansas,away,31,381.0,208.0,173.0,47.0,26.0,8.0,15.0,2.0
+401856866,12,Kansas,Big 12,BYU,home,29,359.0,154.0,205.0,38.0,29.0,5.0,15.0,2.0
+401860925,12,San Diego State,Pac-12,Boise State,away,22,406.0,179.0,227.0,35.0,38.0,7.0,17.0,1.0
+401860925,12,Boise State,Pac-12,San Diego State,home,20,412.0,101.0,311.0,30.0,35.0,4.0,12.0,3.0
+401860918,12,Fresno State,Pac-12,Colorado State,home,49,475.0,265.0,210.0,32.0,21.0,6.0,9.0,1.0
+401860918,12,Colorado State,Pac-12,Fresno State,away,42,571.0,158.0,413.0,39.0,38.0,7.0,16.0,1.0
+401864543,12,Northern Illinois,Mountain West,North Dakota State,away,25,433.0,173.0,260.0,36.0,29.0,7.0,14.0,2.0
+401864543,12,North Dakota State,Mountain West,Northern Illinois,home,31,414.0,134.0,280.0,33.0,26.0,8.0,12.0,2.0
+401856872,12,Utah,Big 12,TCU,away,38,421.0,143.0,278.0,41.0,29.0,7.0,14.0,0.0
+401856872,12,TCU,Big 12,Utah,home,17,259.0,153.0,106.0,29.0,32.0,4.0,14.0,2.0
+401856868,12,Houston,Big 12,West Virginia,away,34,490.0,222.0,268.0,48.0,28.0,9.0,19.0,0.0
+401856868,12,West Virginia,Big 12,Houston,home,31,459.0,329.0,130.0,55.0,26.0,4.0,15.0,0.0
+401860920,12,Washington State,Pac-12,Texas State,away,14,255.0,105.0,150.0,31.0,33.0,3.0,13.0,0.0
+401860920,12,Texas State,Pac-12,Washington State,home,42,421.0,299.0,122.0,45.0,19.0,7.0,13.0,1.0
+401860919,12,Oregon State,Pac-12,Utah State,home,31,361.0,85.0,276.0,32.0,29.0,2.0,10.0,1.0
+401860919,12,Utah State,Pac-12,Oregon State,away,24,393.0,91.0,302.0,37.0,35.0,6.0,14.0,1.0
 401864545,12,Air Force,Mountain West,UTEP,home,52,586.0,429.0,157.0,64.0,6.0,9.0,13.0,0.0
 401864545,12,UTEP,Mountain West,Air Force,away,3,116.0,24.0,92.0,23.0,20.0,3.0,11.0,2.0
+401891330,12,Southern Utah,Big Sky,Chicago State,home,65,554.0,393.0,161.0,48.0,17.0,7.0,11.0,1.0
+401891330,12,Chicago State,FCS Independents,Southern Utah,away,3,170.0,124.0,46.0,26.0,34.0,3.0,14.0,2.0
+401856750,12,Mississippi State,SEC,Tennessee Tech,home,34,458.0,226.0,232.0,25.0,25.0,2.0,6.0,2.0
+401856750,12,Tennessee Tech,Southern,Mississippi State,away,16,322.0,68.0,254.0,28.0,43.0,6.0,16.0,1.0
+401868167,12,Weber State,Big Sky,Utah Tech,home,31,368.0,140.0,228.0,34.0,34.0,7.0,13.0,3.0
+401868167,12,Utah Tech,Big Sky,Weber State,away,24,361.0,94.0,267.0,35.0,34.0,5.0,14.0,1.0
+401868021,12,Georgetown,Patriot,Villanova,away,13,320.0,157.0,163.0,35.0,32.0,3.0,13.0,2.0
+401868021,12,Villanova,Patriot,Georgetown,home,34,484.0,158.0,326.0,34.0,30.0,3.0,9.0,1.0
+401868039,12,Richmond,Patriot,William & Mary,home,17,380.0,259.0,121.0,46.0,16.0,5.0,14.0,1.0
+401868039,12,William & Mary,Patriot,Richmond,away,16,285.0,179.0,106.0,35.0,25.0,4.0,15.0,2.0
+401868244,12,West Georgia,UAC,West Florida,home,16,333.0,65.0,268.0,25.0,30.0,5.0,13.0,1.0
+401868244,12,West Florida,UAC,West Georgia,away,24,403.0,112.0,291.0,36.0,37.0,8.0,13.0,1.0
+401867927,12,Wagner,NEC,Stonehill,away,35,256.0,34.0,222.0,37.0,35.0,8.0,16.0,2.0
+401867927,12,Stonehill,NEC,Wagner,home,31,313.0,67.0,246.0,27.0,29.0,4.0,12.0,2.0
+401867873,12,Northern Iowa,MVFC,Murray State,away,14,161.0,64.0,97.0,28.0,33.0,2.0,14.0,1.0
+401867873,12,Murray State,MVFC,Northern Iowa,home,51,535.0,274.0,261.0,43.0,30.0,8.0,14.0,1.0
+401868059,12,Eastern Kentucky,UAC,Abilene Christian,away,44,398.0,200.0,198.0,39.0,23.0,4.0,11.0,0.0
+401868059,12,Abilene Christian,UAC,Eastern Kentucky,home,25,491.0,168.0,323.0,29.0,34.0,2.0,8.0,4.0
+401868069,12,Central Arkansas,UAC,Austin Peay,home,24,477.0,265.0,212.0,53.0,28.0,6.0,16.0,0.0
+401868069,12,Austin Peay,UAC,Central Arkansas,away,17,251.0,96.0,155.0,21.0,28.0,2.0,11.0,1.0
+401868234,12,Tarleton State,UAC,North Alabama,away,31,561.0,262.0,299.0,40.0,31.0,6.0,13.0,2.0
+401868234,12,North Alabama,UAC,Tarleton State,home,24,364.0,141.0,223.0,30.0,28.0,2.0,13.0,0.0
+401868304,12,Mississippi Valley State,SWAC,Alabama A&M,home,19,238.0,60.0,178.0,34.0,24.0,3.0,15.0,2.0
+401868304,12,Alabama A&M,SWAC,Mississippi Valley State,away,51,453.0,264.0,189.0,39.0,29.0,4.0,10.0,3.0
+401871080,12,Liberty,Conference USA,Western Kentucky,home,45,560.0,216.0,344.0,34.0,25.0,9.0,12.0,2.0
+401871080,12,Western Kentucky,Conference USA,Liberty,away,14,327.0,54.0,273.0,29.0,47.0,9.0,20.0,0.0
+401871078,12,Kennesaw State,Conference USA,Florida International,home,35,396.0,177.0,219.0,35.0,27.0,6.0,12.0,0.0
+401871078,12,Florida International,Conference USA,Kennesaw State,away,24,351.0,120.0,231.0,23.0,39.0,4.0,13.0,0.0
+401868353,12,Prairie View A&M,SWAC,Alabama State,away,45,388.0,251.0,137.0,47.0,23.0,9.0,15.0,1.0
+401868353,12,Alabama State,SWAC,Prairie View A&M,home,10,241.0,68.0,173.0,25.0,31.0,6.0,13.0,2.0
+401871081,12,Sam Houston,Conference USA,Middle Tennessee,home,28,330.0,121.0,209.0,35.0,33.0,8.0,16.0,1.0
+401871081,12,Middle Tennessee,Conference USA,Sam Houston,away,31,433.0,244.0,189.0,36.0,29.0,3.0,10.0,4.0
+401868941,12,Texas Southern,SWAC,Arkansas-Pine Bluff,home,17,369.0,339.0,30.0,55.0,15.0,5.0,15.0,2.0
+401868941,12,Arkansas-Pine Bluff,SWAC,Texas Southern,away,42,453.0,188.0,265.0,31.0,21.0,5.0,8.0,0.0
+401868365,12,Alcorn State,SWAC,Jackson State,home,40,509.0,147.0,362.0,22.0,40.0,6.0,13.0,1.0
+401868365,12,Jackson State,SWAC,Alcorn State,away,54,454.0,165.0,289.0,45.0,30.0,9.0,14.0,0.0
+401869958,12,Georgia State,Sun Belt,Marshall,away,27,458.0,209.0,249.0,43.0,30.0,5.0,15.0,1.0
+401869958,12,Marshall,Sun Belt,Georgia State,home,28,351.0,152.0,199.0,36.0,23.0,4.0,12.0,0.0
+401869953,12,Troy,Sun Belt,Georgia Southern,home,7,127.0,-7.0,134.0,21.0,26.0,2.0,10.0,3.0
+401869953,12,Georgia Southern,Sun Belt,Troy,away,45,410.0,129.0,281.0,34.0,29.0,8.0,15.0,0.0
+401861968,12,UConn,FBS Independents,Old Dominion,home,29,485.0,246.0,239.0,48.0,22.0,4.0,10.0,1.0
+401861968,12,Old Dominion,Sun Belt,UConn,away,21,392.0,53.0,339.0,22.0,45.0,4.0,13.0,0.0
+401869946,12,Louisiana,Sun Belt,Coastal Carolina,home,38,369.0,140.0,229.0,35.0,20.0,5.0,12.0,1.0
+401869946,12,Coastal Carolina,Sun Belt,Louisiana,away,24,395.0,105.0,290.0,33.0,38.0,6.0,13.0,3.0
+401869929,12,UL Monroe,Sun Belt,App State,away,16,277.0,103.0,174.0,36.0,26.0,4.0,15.0,1.0
+401869929,12,App State,Sun Belt,UL Monroe,home,17,349.0,161.0,188.0,41.0,32.0,5.0,16.0,1.0
+401871101,12,Southern Miss,Sun Belt,South Alabama,home,35,415.0,121.0,294.0,24.0,36.0,5.0,12.0,1.0
+401871101,12,South Alabama,Sun Belt,Southern Miss,away,40,514.0,247.0,267.0,51.0,28.0,5.0,15.0,1.0
 401866467,12,Akron,Mid-American,Massachusetts,away,34,379.0,214.0,165.0,35.0,17.0,3.0,9.0,2.0
 401866467,12,Massachusetts,Mid-American,Akron,home,33,373.0,269.0,104.0,50.0,21.0,7.0,15.0,1.0
+401871077,12,New Mexico State,Conference USA,Delaware,home,30,401.0,123.0,278.0,29.0,34.0,7.0,14.0,0.0
+401871077,12,Delaware,Conference USA,New Mexico State,away,42,523.0,125.0,398.0,32.0,41.0,2.0,11.0,0.0
+401871079,12,Jacksonville State,Conference USA,Missouri State,home,25,417.0,151.0,266.0,29.0,32.0,6.0,13.0,1.0
+401871079,12,Missouri State,Conference USA,Jacksonville State,away,20,335.0,174.0,161.0,40.0,30.0,5.0,13.0,0.0
+401868294,12,Houston Christian,Southland,UT Rio Grande Valley,home,14,391.0,115.0,276.0,42.0,49.0,9.0,20.0,2.0
+401868294,12,UT Rio Grande Valley,Southland,Houston Christian,away,26,257.0,87.0,170.0,35.0,26.0,2.0,11.0,2.0
+401872643,12,Mercyhurst,NEC,New Haven,home,31,363.0,185.0,178.0,38.0,28.0,7.0,15.0,0.0
+401872643,12,New Haven,NEC,Mercyhurst,away,13,175.0,81.0,94.0,24.0,24.0,3.0,12.0,0.0
+401867998,12,Colgate,Patriot,Bucknell,away,21,301.0,109.0,192.0,35.0,26.0,5.0,14.0,2.0
+401867998,12,Bucknell,Patriot,Colgate,home,20,344.0,91.0,253.0,27.0,35.0,5.0,14.0,2.0
+401868015,12,Holy Cross,Patriot,Fordham,home,20,359.0,141.0,218.0,35.0,23.0,4.0,12.0,2.0
+401868015,12,Fordham,Patriot,Holy Cross,away,10,272.0,109.0,163.0,39.0,25.0,6.0,15.0,2.0
+401868032,12,Lehigh,Patriot,Lafayette,away,51,476.0,218.0,258.0,45.0,16.0,5.0,11.0,0.0
+401868032,12,Lafayette,Patriot,Lehigh,home,48,546.0,174.0,372.0,38.0,30.0,5.0,12.0,1.0
+401869141,12,McNeese,Southland,Lamar,home,17,314.0,150.0,164.0,35.0,19.0,2.0,9.0,2.0
+401869141,12,Lamar,Southland,McNeese,away,19,345.0,185.0,160.0,41.0,29.0,6.0,16.0,0.0
+401868947,12,Florida A&M,SWAC,Bethune-Cookman,away,27,266.0,139.0,127.0,45.0,23.0,3.0,15.0,1.0
+401868947,12,Bethune-Cookman,SWAC,Florida A&M,home,14,271.0,181.0,90.0,39.0,24.0,5.0,14.0,5.0
+401868218,12,Morehead State,Pioneer,Butler,away,7,250.0,12.0,238.0,21.0,37.0,7.0,14.0,2.0
+401868218,12,Butler,Pioneer,Morehead State,home,24,343.0,239.0,104.0,45.0,18.0,9.0,14.0,0.0
+401868083,12,UC Davis,Big Sky,Cal Poly,home,44,528.0,242.0,286.0,48.0,36.0,6.0,15.0,3.0
+401868083,12,Cal Poly,Big Sky,UC Davis,away,43,363.0,53.0,310.0,24.0,33.0,6.0,13.0,2.0
+401856867,12,Colorado,Big 12,Cincinnati,away,28,433.0,121.0,312.0,28.0,26.0,3.0,9.0,4.0
+401856867,12,Cincinnati,Big 12,Colorado,home,35,433.0,225.0,208.0,54.0,19.0,10.0,15.0,1.0
+401867854,12,South Dakota,MVFC,Illinois State,away,10,323.0,131.0,192.0,27.0,32.0,2.0,13.0,0.0
+401867854,12,Illinois State,MVFC,South Dakota,home,3,270.0,110.0,160.0,35.0,42.0,8.0,19.0,1.0
+401867915,12,Robert Morris,NEC,Long Island University,home,22,339.0,64.0,275.0,22.0,44.0,4.0,12.0,4.0
+401867915,12,Long Island University,NEC,Robert Morris,away,26,354.0,110.0,244.0,37.0,29.0,8.0,17.0,1.0
+401867881,12,North Dakota,MVFC,Southern Illinois,home,28,530.0,143.0,387.0,32.0,38.0,4.0,11.0,1.0
+401867881,12,Southern Illinois,MVFC,North Dakota,away,23,431.0,162.0,269.0,32.0,37.0,5.0,13.0,1.0
+401867959,12,South Carolina State,MEAC,Delaware State,home,26,404.0,193.0,211.0,45.0,33.0,8.0,17.0,1.0
+401867959,12,Delaware State,MEAC,South Carolina State,away,16,329.0,67.0,262.0,21.0,38.0,7.0,15.0,0.0
+401867965,12,Norfolk State,MEAC,Howard,home,35,460.0,290.0,170.0,41.0,20.0,8.0,13.0,1.0
+401867965,12,Howard,MEAC,Norfolk State,away,7,319.0,129.0,190.0,35.0,34.0,9.0,16.0,4.0
+401867971,12,North Carolina Central,MEAC,Morgan State,home,41,379.0,181.0,198.0,36.0,25.0,5.0,12.0,0.0
+401867971,12,Morgan State,MEAC,North Carolina Central,away,31,279.0,57.0,222.0,27.0,34.0,3.0,12.0,1.0
+401867864,12,Indiana State,MVFC,South Dakota State,away,13,313.0,90.0,223.0,28.0,36.0,3.0,13.0,0.0
+401867864,12,South Dakota State,MVFC,Indiana State,home,52,533.0,255.0,278.0,44.0,34.0,8.0,11.0,2.0
+401867906,12,Central Connecticut,NEC,Duquesne,home,17,353.0,235.0,118.0,40.0,23.0,4.0,12.0,4.0
+401867906,12,Duquesne,NEC,Central Connecticut,away,24,353.0,233.0,120.0,38.0,20.0,2.0,12.0,1.0
+401862836,12,UTSA,American Athletic,UAB,away,19,336.0,197.0,139.0,47.0,22.0,6.0,17.0,3.0
+401862836,12,UAB,American Athletic,UTSA,home,17,227.0,109.0,118.0,39.0,25.0,5.0,15.0,2.0
+401862833,12,South Florida,American Athletic,Florida Atlantic,away,14,430.0,45.0,385.0,27.0,49.0,6.0,15.0,2.0
+401862833,12,Florida Atlantic,American Athletic,South Florida,home,35,502.0,116.0,386.0,28.0,38.0,7.0,11.0,1.0
+401862832,12,Tulsa,American Athletic,Charlotte,home,42,482.0,197.0,285.0,39.0,29.0,4.0,12.0,1.0
+401862832,12,Charlotte,American Athletic,Tulsa,away,14,259.0,173.0,86.0,31.0,29.0,4.0,14.0,1.0
+401862835,12,Tulane,American Athletic,North Texas,home,28,396.0,113.0,283.0,27.0,23.0,2.0,8.0,2.0
+401862835,12,North Texas,American Athletic,Tulane,away,24,489.0,302.0,187.0,59.0,23.0,11.0,20.0,2.0
 401862830,12,Temple,American Athletic,Rice,home,27,410.0,300.0,110.0,35.0,17.0,5.0,10.0,2.0
 401862830,12,Rice,American Athletic,Temple,away,31,458.0,264.0,194.0,52.0,25.0,5.0,15.0,1.0
+401869149,12,Incarnate Word,Southland,East Texas A&M,away,66,548.0,231.0,317.0,36.0,31.0,8.0,13.0,0.0
+401869149,12,East Texas A&M,Southland,Incarnate Word,home,3,355.0,86.0,269.0,34.0,43.0,5.0,18.0,2.0
+401868352,12,Mercer,Southern,East Tennessee State,home,28,325.0,229.0,96.0,36.0,21.0,3.0,13.0,0.0
+401868352,12,East Tennessee State,Southern,Mercer,away,25,406.0,260.0,146.0,50.0,27.0,6.0,16.0,2.0
+401868380,12,Furman,Southern,VMI,away,35,485.0,202.0,283.0,41.0,28.0,6.0,11.0,1.0
+401868380,12,VMI,Southern,Furman,home,3,226.0,219.0,7.0,53.0,5.0,5.0,13.0,2.0
+401856747,12,Auburn,SEC,Samford,home,59,672.0,192.0,480.0,30.0,31.0,4.0,9.0,1.0
+401856747,12,Samford,Southern,Auburn,away,17,334.0,90.0,244.0,32.0,43.0,5.0,17.0,0.0
 401868323,12,Nicholls,Southland,SE Louisiana,home,10,164.0,74.0,90.0,26.0,31.0,4.0,15.0,3.0
-401868323,12,SE Louisiana,Southland,Nicholls,away,38,469.0,316.0,153.0,51.0,24.0,7.0,17.0,2.0
+401868323,12,SE Louisiana,Southland,Nicholls,away,38,477.0,324.0,153.0,51.0,24.0,7.0,17.0,2.0
+401862831,12,East Carolina,American Athletic,Army,away,10,318.0,181.0,137.0,34.0,24.0,5.0,11.0,1.0
+401862831,12,Army,American Athletic,East Carolina,home,6,264.0,180.0,84.0,47.0,18.0,3.0,13.0,1.0
+401858308,12,California,ACC,Stanford,home,28,387.0,183.0,204.0,39.0,30.0,7.0,16.0,1.0
+401858308,12,Stanford,ACC,California,away,44,412.0,197.0,215.0,34.0,27.0,5.0,12.0,0.0
+401858307,12,Notre Dame,FBS Independents,SMU,home,24,464.0,152.0,312.0,35.0,29.0,5.0,9.0,2.0
+401858307,12,SMU,ACC,Notre Dame,away,3,327.0,111.0,216.0,25.0,45.0,6.0,17.0,1.0
+401858528,12,Michigan,Big Ten,UCLA,home,18,247.0,120.0,127.0,43.0,24.0,5.0,15.0,1.0
+401858528,12,UCLA,Big Ten,Michigan,away,16,296.0,107.0,189.0,42.0,32.0,7.0,18.0,3.0
+401858534,12,Maryland,Big Ten,USC,away,21,352.0,101.0,251.0,24.0,39.0,7.0,13.0,3.0
+401858534,12,USC,Big Ten,Maryland,home,35,421.0,184.0,237.0,38.0,35.0,8.0,16.0,0.0
+401858530,12,Minnesota,Big Ten,Northwestern,home,20,379.0,155.0,224.0,28.0,38.0,4.0,12.0,0.0
+401858530,12,Northwestern,Big Ten,Minnesota,away,17,365.0,196.0,169.0,36.0,23.0,5.0,12.0,1.0
+401858535,12,Washington,Big Ten,Indiana,home,27,443.0,189.0,254.0,32.0,42.0,6.0,17.0,1.0
+401858535,12,Indiana,Big Ten,Washington,away,24,392.0,152.0,240.0,37.0,29.0,2.0,15.0,0.0
 401858529,12,Oregon,Big Ten,Michigan State,away,45,422.0,188.0,234.0,38.0,34.0,10.0,15.0,0.0
 401858529,12,Michigan State,Big Ten,Oregon,home,7,200.0,80.0,120.0,37.0,23.0,6.0,15.0,2.0
+401858531,12,Ohio State,Big Ten,Nebraska,away,28,335.0,76.0,259.0,22.0,27.0,5.0,9.0,2.0
+401858531,12,Nebraska,Big Ten,Ohio State,home,31,376.0,176.0,200.0,45.0,28.0,10.0,16.0,0.0
+401858532,12,Penn State,Big Ten,Rutgers,home,24,387.0,154.0,233.0,35.0,21.0,4.0,10.0,2.0
+401858532,12,Rutgers,Big Ten,Penn State,away,25,263.0,85.0,178.0,33.0,39.0,4.0,16.0,0.0
+401858533,12,Purdue,Big Ten,Wisconsin,home,10,199.0,66.0,133.0,22.0,34.0,6.0,14.0,1.0
+401858533,12,Wisconsin,Big Ten,Purdue,away,42,508.0,381.0,127.0,51.0,19.0,12.0,16.0,0.0
+401858527,12,Iowa,Big Ten,Illinois,away,34,401.0,263.0,138.0,52.0,26.0,7.0,16.0,1.0
+401858527,12,Illinois,Big Ten,Iowa,home,17,346.0,28.0,318.0,17.0,39.0,5.0,13.0,2.0
 401866468,12,Toledo,Mid-American,Bowling Green,home,19,290.0,99.0,191.0,41.0,24.0,5.0,16.0,0.0
 401866468,12,Bowling Green,Mid-American,Toledo,away,0,188.0,44.0,144.0,29.0,22.0,1.0,12.0,1.0
 401866466,12,Kent State,Mid-American,Miami (OH),home,3,170.0,31.0,139.0,19.0,20.0,2.0,9.0,1.0
@@ -2831,9 +2985,293 @@ gameId,week,team,conference,opponent,homeAway,points,totalYards,rushingYards,net
 401866469,12,Buffalo,Mid-American,Central Michigan,home,40,435.0,283.0,152.0,44.0,13.0,7.0,12.0,0.0
 401866465,12,Western Michigan,Mid-American,Eastern Michigan,home,34,341.0,235.0,106.0,43.0,18.0,5.0,12.0,1.0
 401866465,12,Eastern Michigan,Mid-American,Western Michigan,away,27,330.0,188.0,142.0,42.0,25.0,1.0,9.0,1.0
+401856755,12,Texas,SEC,Arkansas,home,45,448.0,116.0,332.0,30.0,28.0,6.0,11.0,0.0
+401856755,12,Arkansas,SEC,Texas,away,3,363.0,110.0,253.0,33.0,38.0,3.0,14.0,2.0
+401856748,12,Vanderbilt,SEC,Florida,away,27,378.0,178.0,200.0,38.0,25.0,7.0,15.0,1.0
+401856748,12,Florida,SEC,Vanderbilt,home,34,411.0,170.0,241.0,44.0,28.0,11.0,16.0,1.0
+401856753,12,South Carolina,SEC,Georgia,home,6,218.0,131.0,87.0,31.0,18.0,5.0,11.0,1.0
+401856753,12,Georgia,SEC,South Carolina,away,34,421.0,140.0,281.0,42.0,23.0,4.0,9.0,0.0
+401856751,12,Missouri,SEC,Kentucky,home,28,391.0,77.0,314.0,28.0,22.0,6.0,10.0,1.0
+401856751,12,Kentucky,SEC,Missouri,away,14,446.0,158.0,288.0,35.0,43.0,7.0,14.0,3.0
+401856754,12,Tennessee,SEC,LSU,home,27,308.0,203.0,105.0,43.0,28.0,4.0,17.0,3.0
+401856754,12,LSU,SEC,Tennessee,away,13,265.0,43.0,222.0,34.0,39.0,5.0,17.0,3.0
+401856749,12,Wofford,Southern,Ole Miss,away,17,245.0,39.0,206.0,30.0,25.0,3.0,15.0,2.0
+401856749,12,Ole Miss,SEC,Wofford,home,59,789.0,227.0,562.0,44.0,36.0,8.0,10.0,3.0
+401856752,12,Texas A&M,SEC,Oklahoma,away,7,185.0,54.0,131.0,32.0,20.0,2.0,11.0,1.0
+401856752,12,Oklahoma,SEC,Texas A&M,home,28,421.0,152.0,269.0,37.0,34.0,6.0,14.0,2.0
+401856746,12,Chattanooga,Southern,Alabama,away,0,86.0,27.0,59.0,24.0,12.0,1.0,9.0,0.0
+401856746,12,Alabama,SEC,Chattanooga,home,47,553.0,263.0,290.0,42.0,30.0,6.0,10.0,0.0
+401866700,12,Sacred Heart,Coastal Athletic,Merrimack,away,35,443.0,319.0,124.0,39.0,13.0,6.0,10.0,1.0
+401866700,12,Merrimack,FCS Independents,Sacred Heart,home,10,344.0,159.0,185.0,38.0,27.0,6.0,14.0,2.0
 401868314,12,Northwestern State,Southland,Stephen F. Austin,away,0,210.0,64.0,146.0,25.0,36.0,2.0,14.0,1.0
 401868314,12,Stephen F. Austin,Southland,Northwestern State,home,66,703.0,286.0,417.0,50.0,32.0,8.0,12.0,0.0
+401866696,12,Rhode Island,Coastal Athletic,Bryant,away,7,261.0,111.0,150.0,35.0,26.0,4.0,10.0,2.0
+401866696,12,Bryant,Coastal Athletic,Rhode Island,home,28,300.0,215.0,85.0,40.0,10.0,7.0,12.0,0.0
+401862834,12,Navy,American Athletic,Memphis,home,38,445.0,335.0,110.0,54.0,11.0,3.0,12.0,1.0
+401862834,12,Memphis,American Athletic,Navy,away,34,528.0,326.0,202.0,41.0,33.0,3.0,15.0,3.0
+401858304,12,NC State,ACC,Florida State,away,28,464.0,172.0,292.0,42.0,36.0,8.0,16.0,0.0
+401858304,12,Florida State,ACC,NC State,home,10,283.0,77.0,206.0,25.0,37.0,5.0,13.0,2.0
+401858310,12,Wake Forest,ACC,Georgia Tech,away,50,607.0,258.0,349.0,47.0,23.0,4.0,8.0,1.0
+401858310,12,Georgia Tech,ACC,Wake Forest,home,29,389.0,289.0,100.0,43.0,16.0,5.0,10.0,3.0
+401858306,12,Pittsburgh,ACC,Louisville,away,10,150.0,48.0,102.0,25.0,28.0,2.0,13.0,4.0
+401858306,12,Louisville,ACC,Pittsburgh,home,42,396.0,87.0,309.0,42.0,41.0,8.0,16.0,2.0
+401858309,12,Syracuse,ACC,Boston College,away,15,530.0,124.0,406.0,28.0,53.0,7.0,16.0,0.0
+401858309,12,Boston College,ACC,Syracuse,home,27,399.0,268.0,131.0,36.0,24.0,5.0,13.0,0.0
 401858303,12,Clemson,ACC,Duke,away,20,384.0,220.0,164.0,51.0,30.0,8.0,18.0,2.0
 401858303,12,Duke,ACC,Clemson,home,10,247.0,98.0,149.0,22.0,38.0,6.0,16.0,1.0
+401858305,12,Virginia,ACC,North Carolina,home,41,464.0,167.0,297.0,35.0,24.0,5.0,10.0,0.0
+401858305,12,North Carolina,ACC,Virginia,away,24,581.0,227.0,354.0,38.0,46.0,8.0,17.0,2.0
+401858302,12,Miami,ACC,Virginia Tech,home,28,396.0,155.0,241.0,38.0,37.0,9.0,14.0,2.0
+401858302,12,Virginia Tech,ACC,Miami,away,20,208.0,40.0,168.0,19.0,36.0,5.0,13.0,0.0
+401864544,12,UNLV,Mountain West,San José State,away,24,346.0,149.0,197.0,41.0,27.0,7.0,14.0,2.0
+401864544,12,San José State,Mountain West,UNLV,home,22,306.0,56.0,250.0,23.0,40.0,7.0,16.0,1.0
+401864541,12,Nevada,Mountain West,Hawai'i,home,16,311.0,205.0,106.0,42.0,19.0,3.0,12.0,1.0
+401864541,12,Hawai'i,Mountain West,Nevada,away,8,182.0,41.0,141.0,21.0,36.0,2.0,12.0,1.0
 401864542,12,Wyoming,Mountain West,New Mexico,home,17,188.0,46.0,142.0,25.0,23.0,3.0,12.0,0.0
 401864542,12,New Mexico,Mountain West,Wyoming,away,24,433.0,199.0,234.0,40.0,40.0,7.0,16.0,2.0
+401867812,12,Dartmouth,Ivy,Brown,home,17,352.0,118.0,234.0,42.0,31.0,8.0,16.0,0.0
+401867812,12,Brown,Ivy,Dartmouth,away,7,310.0,161.0,149.0,35.0,28.0,2.0,10.0,2.0
+401866697,12,Monmouth,Coastal Athletic,Campbell,away,55,682.0,173.0,509.0,30.0,40.0,7.0,14.0,1.0
+401866697,12,Campbell,Coastal Athletic,Monmouth,home,49,598.0,254.0,344.0,37.0,42.0,7.0,16.0,2.0
+401868178,12,Eastern Illinois,OVC,Charleston Southern,home,20,335.0,155.0,180.0,33.0,44.0,3.0,17.0,0.0
+401868178,12,Charleston Southern,OVC,Eastern Illinois,away,17,295.0,271.0,24.0,47.0,5.0,1.0,13.0,1.0
+401867825,12,Cornell,Ivy,Columbia,away,45,644.0,359.0,285.0,40.0,32.0,6.0,12.0,2.0
+401867825,12,Columbia,Ivy,Cornell,home,46,389.0,94.0,295.0,26.0,41.0,7.0,14.0,0.0
+401868226,12,Marist,Pioneer,Davidson,away,35,401.0,148.0,253.0,37.0,30.0,8.0,14.0,1.0
+401868226,12,Davidson,Pioneer,Marist,home,7,306.0,96.0,210.0,37.0,26.0,1.0,11.0,3.0
+401868253,12,Presbyterian,Pioneer,Dayton,home,11,259.0,62.0,197.0,29.0,33.0,5.0,16.0,1.0
+401868253,12,Dayton,Pioneer,Presbyterian,away,27,337.0,212.0,125.0,41.0,19.0,6.0,14.0,1.0
+401868092,12,Portland State,Big Sky,Eastern Washington,away,40,492.0,122.0,370.0,37.0,41.0,9.0,16.0,1.0
+401868092,12,Eastern Washington,Big Sky,Portland State,home,38,450.0,86.0,364.0,21.0,37.0,5.0,11.0,0.0
+401866698,12,Towson,Coastal Athletic,Elon,home,28,445.0,100.0,345.0,31.0,46.0,8.0,16.0,1.0
+401866698,12,Elon,Coastal Athletic,Towson,away,24,421.0,225.0,196.0,33.0,33.0,5.0,11.0,2.0
+401868193,12,Tennessee State,OVC,Gardner-Webb,away,16,311.0,100.0,211.0,38.0,30.0,3.0,14.0,2.0
+401868193,12,Gardner-Webb,OVC,Tennessee State,home,12,315.0,103.0,212.0,34.0,36.0,4.0,15.0,2.0
+401866695,12,Stony Brook,Coastal Athletic,Hampton,home,20,344.0,153.0,191.0,45.0,30.0,7.0,16.0,3.0
+401866695,12,Hampton,Coastal Athletic,Stony Brook,away,10,252.0,10.0,242.0,30.0,30.0,2.0,14.0,0.0
+401868208,12,Western Illinois,OVC,Lindenwood,away,41,431.0,335.0,96.0,61.0,17.0,7.0,14.0,0.0
+401868208,12,Lindenwood,OVC,Western Illinois,home,7,125.0,36.0,89.0,29.0,23.0,3.0,12.0,3.0
+401866699,12,New Hampshire,Coastal Athletic,Maine,away,24,294.0,49.0,245.0,26.0,38.0,5.0,15.0,0.0
+401866699,12,Maine,Coastal Athletic,New Hampshire,home,21,403.0,215.0,188.0,42.0,23.0,6.0,14.0,1.0
+401868117,12,Montana State,Big Sky,Montana,home,42,582.0,317.0,265.0,36.0,25.0,5.0,10.0,0.0
+401868117,12,Montana,Big Sky,Montana State,away,16,417.0,80.0,337.0,29.0,50.0,5.0,13.0,1.0
+401866694,12,UAlbany,Coastal Athletic,North Carolina A&T,away,24,317.0,107.0,210.0,33.0,31.0,4.0,13.0,0.0
+401866694,12,North Carolina A&T,Coastal Athletic,UAlbany,home,7,181.0,68.0,113.0,34.0,22.0,7.0,15.0,3.0
+401868128,12,Northern Colorado,Big Sky,Northern Arizona,away,26,433.0,224.0,209.0,33.0,31.0,7.0,13.0,2.0
+401868128,12,Northern Arizona,Big Sky,Northern Colorado,home,35,494.0,173.0,321.0,31.0,35.0,6.0,11.0,1.0
+401872619,12,Princeton,Ivy,Pennsylvania,home,12,393.0,70.0,323.0,25.0,40.0,1.0,12.0,5.0
+401872619,12,Pennsylvania,Ivy,Princeton,away,19,221.0,114.0,107.0,50.0,25.0,5.0,19.0,0.0
+401868287,12,Stetson,Pioneer,San Diego,away,21,252.0,18.0,234.0,15.0,40.0,4.0,11.0,1.0
+401868287,12,San Diego,Pioneer,Stetson,home,59,586.0,317.0,269.0,56.0,28.0,14.0,18.0,0.0
+401868203,12,UT Martin,OVC,Southeast Missouri State,away,51,611.0,206.0,405.0,46.0,31.0,6.0,13.0,2.0
+401868203,12,Southeast Missouri State,OVC,UT Martin,home,47,427.0,333.0,94.0,39.0,15.0,4.0,12.0,3.0
+401868283,12,Valparaiso,Pioneer,St. Thomas (MN),home,7,100.0,-14.0,114.0,23.0,37.0,2.0,15.0,3.0
+401868283,12,St. Thomas (MN),Pioneer,Valparaiso,away,13,220.0,124.0,96.0,39.0,24.0,4.0,15.0,3.0
+401868396,12,Western Carolina,Southern,The Citadel,home,38,522.0,193.0,329.0,32.0,38.0,7.0,13.0,0.0
+401868396,12,The Citadel,Southern,Western Carolina,away,23,415.0,337.0,78.0,50.0,12.0,3.0,11.0,1.0
+401934095,13,Monmouth,Coastal Athletic,Harvard,home,34,368.0,109.0,259.0,29.0,50.0,9.0,19.0,1.0
+401934095,13,Harvard,Ivy,Monmouth,away,41,441.0,257.0,184.0,49.0,22.0,9.0,16.0,1.0
+401868354,13,Alabama State,SWAC,Tuskegee,home,45,428.0,183.0,245.0,38.0,28.0,7.0,14.0,1.0
+401868354,13,Tuskegee,SIAC,Alabama State,away,0,152.0,69.0,83.0,34.0,26.0,3.0,16.0,2.0
+401869954,13,Georgia Southern,Sun Belt,Louisiana Tech,home,41,426.0,198.0,228.0,26.0,30.0,4.0,10.0,1.0
+401869954,13,Louisiana Tech,Sun Belt,Georgia Southern,away,3,291.0,76.0,215.0,42.0,22.0,4.0,13.0,4.0
+401856877,13,Kansas,Big 12,Oklahoma State,away,47,556.0,360.0,196.0,68.0,25.0,9.0,18.0,1.0
+401856877,13,Oklahoma State,Big 12,Kansas,home,49,557.0,164.0,393.0,28.0,44.0,7.0,14.0,0.0
+401856878,13,Iowa State,Big 12,Kansas State,home,38,552.0,323.0,229.0,39.0,17.0,6.0,13.0,0.0
+401856878,13,Kansas State,Big 12,Iowa State,away,20,376.0,170.0,206.0,35.0,20.0,3.0,12.0,2.0
+401856874,13,Houston,Big 12,Baylor,home,30,540.0,275.0,265.0,54.0,30.0,7.0,16.0,1.0
+401856874,13,Baylor,Big 12,Houston,away,27,466.0,200.0,266.0,28.0,39.0,6.0,14.0,1.0
+401856879,13,TCU,Big 12,Texas Tech,away,27,463.0,245.0,218.0,49.0,37.0,9.0,18.0,2.0
+401856879,13,Texas Tech,Big 12,TCU,home,48,459.0,87.0,372.0,24.0,28.0,3.0,8.0,1.0
+401860926,13,Colorado State,Pac-12,Boise State,home,28,441.0,182.0,259.0,33.0,40.0,9.0,15.0,2.0
+401860926,13,Boise State,Pac-12,Colorado State,away,49,561.0,221.0,340.0,37.0,28.0,7.0,9.0,1.0
+401860927,13,Oregon State,Pac-12,Fresno State,away,38,393.0,135.0,258.0,26.0,26.0,3.0,8.0,0.0
+401860927,13,Fresno State,Pac-12,Oregon State,home,10,338.0,93.0,245.0,39.0,44.0,9.0,19.0,2.0
+401864549,13,San José State,Mountain West,North Dakota State,home,31,386.0,80.0,306.0,30.0,50.0,7.0,17.0,3.0
+401864549,13,North Dakota State,Mountain West,San José State,away,38,409.0,183.0,226.0,43.0,23.0,5.0,16.0,1.0
+401864550,13,UTEP,Mountain West,Northern Illinois,away,24,353.0,159.0,194.0,45.0,34.0,6.0,20.0,2.0
+401864550,13,Northern Illinois,Mountain West,UTEP,home,31,349.0,137.0,212.0,28.0,34.0,4.0,12.0,2.0
+401864547,13,Hawai'i,Mountain West,Sacramento State,home,16,381.0,93.0,288.0,23.0,50.0,6.0,15.0,1.0
+401864547,13,Sacramento State,Mid-American,Hawai'i,away,13,257.0,122.0,135.0,28.0,21.0,5.0,13.0,0.0
+401860929,13,Washington State,Pac-12,San Diego State,home,20,374.0,338.0,36.0,64.0,7.0,8.0,16.0,1.0
+401860929,13,San Diego State,Pac-12,Washington State,away,14,222.0,109.0,113.0,24.0,25.0,5.0,13.0,1.0
+401856880,13,Utah,Big 12,West Virginia,home,52,531.0,111.0,420.0,38.0,31.0,7.0,13.0,1.0
+401856880,13,West Virginia,Big 12,Utah,away,28,444.0,191.0,253.0,50.0,28.0,7.0,16.0,0.0
+401860928,13,Utah State,Pac-12,Texas State,home,37,480.0,154.0,326.0,36.0,32.0,4.0,14.0,1.0
+401860928,13,Texas State,Pac-12,Utah State,away,31,520.0,126.0,394.0,35.0,45.0,5.0,14.0,2.0
+401934100,13,Dayton,Pioneer,Tennessee Tech,away,13,210.0,53.0,157.0,18.0,30.0,5.0,12.0,2.0
+401934100,13,Tennessee Tech,Southern,Dayton,home,31,422.0,87.0,335.0,32.0,42.0,7.0,15.0,0.0
+401934098,13,Illinois State,MVFC,Austin Peay,away,30,346.0,124.0,222.0,30.0,43.0,7.0,17.0,3.0
+401934098,13,Austin Peay,UAC,Illinois State,home,37,424.0,219.0,205.0,34.0,37.0,5.0,15.0,0.0
+401870804,13,Kennesaw State,Conference USA,Western Kentucky,away,35,428.0,117.0,311.0,27.0,38.0,4.0,13.0,1.0
+401870804,13,Western Kentucky,Conference USA,Kennesaw State,home,31,472.0,200.0,272.0,52.0,37.0,9.0,19.0,1.0
+401871082,13,Sam Houston,Conference USA,Florida International,away,16,283.0,99.0,184.0,34.0,30.0,8.0,16.0,2.0
+401871082,13,Florida International,Conference USA,Sam Houston,home,28,398.0,164.0,234.0,37.0,32.0,5.0,12.0,2.0
+401871083,13,New Mexico State,Conference USA,Middle Tennessee,away,35,486.0,126.0,360.0,31.0,47.0,8.0,16.0,4.0
+401871083,13,Middle Tennessee,Conference USA,New Mexico State,home,49,489.0,184.0,305.0,38.0,18.0,3.0,8.0,0.0
+401868957,13,Southern,SWAC,Grambling,home,31,517.0,278.0,239.0,43.0,25.0,9.0,15.0,1.0
+401868957,13,Grambling,SWAC,Southern,away,29,372.0,153.0,219.0,27.0,31.0,4.0,12.0,0.0
+401869947,13,Coastal Carolina,Sun Belt,James Madison,away,10,195.0,71.0,124.0,29.0,27.0,5.0,16.0,2.0
+401869947,13,James Madison,Sun Belt,Coastal Carolina,home,66,581.0,314.0,267.0,48.0,28.0,10.0,12.0,0.0
+401871102,13,UL Monroe,Sun Belt,Marshall,home,17,303.0,123.0,180.0,27.0,25.0,1.0,10.0,1.0
+401871102,13,Marshall,Sun Belt,UL Monroe,away,27,396.0,252.0,144.0,50.0,22.0,5.0,14.0,1.0
+401871103,13,Southern Miss,Sun Belt,Old Dominion,away,27,364.0,75.0,289.0,30.0,33.0,7.0,14.0,2.0
+401871103,13,Old Dominion,Sun Belt,Southern Miss,home,10,391.0,35.0,356.0,27.0,62.0,10.0,18.0,5.0
+401869930,13,South Alabama,Sun Belt,App State,home,20,347.0,136.0,211.0,37.0,25.0,6.0,16.0,1.0
+401869930,13,App State,Sun Belt,South Alabama,away,13,361.0,110.0,251.0,43.0,30.0,4.0,12.0,2.0
+401869959,13,Louisiana,Sun Belt,Georgia State,away,40,331.0,220.0,111.0,39.0,16.0,3.0,10.0,0.0
+401869959,13,Georgia State,Sun Belt,Louisiana,home,38,545.0,215.0,330.0,39.0,40.0,7.0,15.0,2.0
+401869939,13,Troy,Sun Belt,Arkansas State,away,7,232.0,99.0,133.0,31.0,25.0,3.0,12.0,2.0
+401869939,13,Arkansas State,Sun Belt,Troy,home,21,331.0,116.0,215.0,39.0,21.0,8.0,15.0,1.0
+401866475,13,Bowling Green,Mid-American,Massachusetts,home,13,205.0,134.0,71.0,37.0,13.0,1.0,10.0,0.0
+401866475,13,Massachusetts,Mid-American,Bowling Green,away,16,209.0,153.0,56.0,44.0,22.0,7.0,19.0,0.0
+401871062,13,Jacksonville State,Conference USA,Delaware,away,28,357.0,114.0,243.0,38.0,29.0,5.0,12.0,1.0
+401871062,13,Delaware,Conference USA,Jacksonville State,home,14,387.0,105.0,282.0,24.0,47.0,5.0,12.0,2.0
+401871063,13,Liberty,Conference USA,Missouri State,away,52,678.0,317.0,361.0,42.0,25.0,7.0,11.0,1.0
+401871063,13,Missouri State,Conference USA,Liberty,home,29,366.0,104.0,262.0,22.0,38.0,6.0,13.0,1.0
+401934097,13,UAlbany,Coastal Athletic,Lehigh,away,14,246.0,158.0,88.0,39.0,20.0,7.0,16.0,0.0
+401934097,13,Lehigh,Patriot,UAlbany,home,17,321.0,154.0,167.0,45.0,17.0,6.0,15.0,2.0
+401861969,13,Wyoming,Mountain West,UConn,home,10,254.0,90.0,164.0,23.0,34.0,3.0,12.0,1.0
+401861969,13,UConn,FBS Independents,Wyoming,away,17,444.0,250.0,194.0,46.0,21.0,10.0,16.0,1.0
+401856876,13,Cincinnati,Big 12,BYU,away,10,321.0,221.0,100.0,40.0,23.0,8.0,17.0,1.0
+401856876,13,BYU,Big 12,Cincinnati,home,42,510.0,178.0,332.0,30.0,28.0,7.0,11.0,1.0
+401856875,13,Colorado,Big 12,UCF,home,47,457.0,306.0,151.0,59.0,22.0,10.0,18.0,0.0
+401856875,13,UCF,Big 12,Colorado,away,28,313.0,110.0,203.0,24.0,28.0,2.0,11.0,2.0
+401934101,13,Northern Arizona,Big Sky,Long Island University,home,49,563.0,269.0,294.0,40.0,23.0,6.0,10.0,0.0
+401934101,13,Long Island University,NEC,Northern Arizona,away,16,292.0,161.0,131.0,34.0,24.0,8.0,15.0,0.0
+401934096,13,Idaho State,Big Sky,North Dakota,away,38,490.0,90.0,400.0,22.0,55.0,7.0,16.0,3.0
+401934096,13,North Dakota,MVFC,Idaho State,home,41,561.0,325.0,236.0,44.0,27.0,5.0,14.0,1.0
+401862843,13,North Texas,American Athletic,UAB,home,23,368.0,246.0,122.0,60.0,10.0,4.0,13.0,0.0
+401862843,13,UAB,American Athletic,North Texas,away,8,253.0,121.0,132.0,28.0,24.0,3.0,12.0,2.0
+401862837,13,East Carolina,American Athletic,Florida Atlantic,home,16,381.0,99.0,282.0,38.0,48.0,4.0,18.0,0.0
+401862837,13,Florida Atlantic,American Athletic,East Carolina,away,42,391.0,138.0,253.0,32.0,30.0,5.0,12.0,1.0
+401862842,13,Navy,American Athletic,Charlotte,away,28,362.0,272.0,90.0,59.0,11.0,8.0,13.0,1.0
+401862842,13,Charlotte,American Athletic,Navy,home,26,390.0,55.0,335.0,21.0,27.0,9.0,13.0,0.0
+401862841,13,Army,American Athletic,Rice,away,35,333.0,324.0,9.0,54.0,5.0,7.0,14.0,0.0
+401862841,13,Rice,American Athletic,Army,home,17,339.0,229.0,110.0,45.0,16.0,4.0,13.0,2.0
+401862840,13,Tulsa,American Athletic,UTSA,away,22,274.0,57.0,217.0,27.0,26.0,3.0,10.0,0.0
+401862840,13,UTSA,American Athletic,Tulsa,home,28,526.0,162.0,364.0,38.0,33.0,8.0,17.0,1.0
+401934102,13,Montana,Big Sky,Incarnate Word,home,48,496.0,198.0,298.0,40.0,38.0,7.0,19.0,1.0
+401934102,13,Incarnate Word,Southland,Montana,away,32,613.0,119.0,494.0,30.0,51.0,2.0,15.0,4.0
+401858316,13,SMU,ACC,Stanford,away,34,459.0,134.0,325.0,35.0,39.0,7.0,14.0,0.0
+401858316,13,Stanford,ACC,SMU,home,35,506.0,117.0,389.0,30.0,46.0,5.0,11.0,3.0
+401858315,13,Pittsburgh,ACC,California,away,17,367.0,187.0,180.0,32.0,28.0,3.0,11.0,4.0
+401858315,13,California,ACC,Pittsburgh,home,41,407.0,14.0,393.0,29.0,48.0,9.0,17.0,2.0
+401856873,13,Arizona,Big 12,Arizona State,home,42,270.0,38.0,232.0,20.0,18.0,1.0,8.0,0.0
+401856873,13,Arizona State,Big 12,Arizona,away,21,482.0,113.0,369.0,40.0,54.0,5.0,19.0,2.0
+401858543,13,USC,Big Ten,UCLA,away,45,409.0,230.0,179.0,48.0,23.0,9.0,14.0,1.0
+401858543,13,UCLA,Big Ten,USC,home,10,243.0,47.0,196.0,25.0,35.0,4.0,11.0,5.0
+401858537,13,Illinois,Big Ten,Northwestern,away,17,331.0,156.0,175.0,36.0,24.0,4.0,9.0,4.0
+401858537,13,Northwestern,Big Ten,Illinois,home,31,326.0,193.0,133.0,40.0,20.0,5.0,10.0,1.0
+401858538,13,Purdue,Big Ten,Indiana,away,14,315.0,139.0,176.0,37.0,31.0,5.0,15.0,2.0
+401858538,13,Indiana,Big Ten,Purdue,home,41,418.0,134.0,284.0,31.0,22.0,3.0,8.0,0.0
+401858539,13,Penn State,Big Ten,Maryland,away,27,388.0,149.0,239.0,31.0,35.0,2.0,11.0,2.0
+401858539,13,Maryland,Big Ten,Penn State,home,26,379.0,114.0,265.0,29.0,30.0,5.0,13.0,1.0
+401858542,13,Rutgers,Big Ten,Michigan State,home,21,266.0,84.0,182.0,26.0,24.0,3.0,8.0,1.0
+401858542,13,Michigan State,Big Ten,Rutgers,away,25,396.0,147.0,249.0,40.0,34.0,10.0,16.0,3.0
+401858540,13,Ohio State,Big Ten,Michigan,home,45,484.0,231.0,253.0,35.0,36.0,7.0,13.0,0.0
+401858540,13,Michigan,Big Ten,Ohio State,away,0,150.0,64.0,86.0,27.0,17.0,3.0,13.0,1.0
+401858544,13,Wisconsin,Big Ten,Minnesota,home,28,482.0,265.0,217.0,51.0,18.0,9.0,15.0,2.0
+401858544,13,Minnesota,Big Ten,Wisconsin,away,5,115.0,11.0,104.0,14.0,28.0,2.0,11.0,0.0
+401858536,13,Iowa,Big Ten,Nebraska,home,31,329.0,156.0,173.0,41.0,18.0,5.0,13.0,1.0
+401858536,13,Nebraska,Big Ten,Iowa,away,7,260.0,107.0,153.0,32.0,29.0,4.0,12.0,3.0
+401858541,13,Oregon,Big Ten,Washington,home,27,320.0,96.0,224.0,32.0,36.0,4.0,14.0,0.0
+401858541,13,Washington,Big Ten,Oregon,away,33,372.0,76.0,296.0,35.0,40.0,9.0,18.0,0.0
+401866471,13,Western Michigan,Mid-American,Miami (OH),home,24,411.0,297.0,114.0,50.0,23.0,10.0,17.0,2.0
+401866471,13,Miami (OH),Mid-American,Western Michigan,away,28,404.0,190.0,214.0,32.0,26.0,5.0,12.0,0.0
+401866473,13,Toledo,Mid-American,Ohio,away,34,437.0,226.0,211.0,36.0,31.0,7.0,13.0,1.0
+401866473,13,Ohio,Mid-American,Toledo,home,31,458.0,130.0,328.0,36.0,36.0,5.0,14.0,1.0
+401866472,13,Buffalo,Mid-American,Akron,away,17,235.0,147.0,88.0,37.0,18.0,3.0,13.0,0.0
+401866472,13,Akron,Mid-American,Buffalo,home,9,304.0,112.0,192.0,35.0,24.0,3.0,12.0,0.0
+401866474,13,Central Michigan,Mid-American,Ball State,away,17,385.0,237.0,148.0,51.0,21.0,7.0,15.0,1.0
+401866474,13,Ball State,Mid-American,Central Michigan,home,10,199.0,92.0,107.0,27.0,25.0,2.0,10.0,1.0
+401866470,13,Kent State,Mid-American,Eastern Michigan,away,12,305.0,71.0,234.0,30.0,27.0,3.0,12.0,3.0
+401866470,13,Eastern Michigan,Mid-American,Kent State,home,17,234.0,139.0,95.0,37.0,27.0,4.0,15.0,0.0
+401856757,13,Alabama,SEC,Auburn,home,23,400.0,184.0,216.0,39.0,32.0,7.0,15.0,3.0
+401856757,13,Auburn,SEC,Alabama,away,30,303.0,169.0,134.0,44.0,11.0,5.0,11.0,2.0
+401856758,13,LSU,SEC,Arkansas,away,25,553.0,305.0,248.0,46.0,37.0,7.0,14.0,0.0
+401856758,13,Arkansas,SEC,LSU,home,10,278.0,75.0,203.0,29.0,35.0,4.0,14.0,2.0
+401856759,13,Florida State,ACC,Florida,home,10,290.0,98.0,192.0,37.0,34.0,5.0,17.0,2.0
+401856759,13,Florida,SEC,Florida State,away,26,282.0,146.0,136.0,39.0,16.0,3.0,12.0,1.0
+401856760,13,Georgia Tech,ACC,Georgia,away,0,162.0,139.0,23.0,29.0,12.0,1.0,10.0,1.0
+401856760,13,Georgia,SEC,Georgia Tech,home,63,600.0,273.0,327.0,42.0,37.0,10.0,12.0,0.0
+401856761,13,Louisville,ACC,Kentucky,away,21,353.0,203.0,150.0,36.0,36.0,9.0,17.0,0.0
+401856761,13,Kentucky,SEC,Louisville,home,24,278.0,154.0,124.0,38.0,15.0,4.0,9.0,1.0
+401856763,13,Oklahoma,SEC,Missouri,away,34,415.0,157.0,258.0,46.0,30.0,7.0,13.0,2.0
+401856763,13,Missouri,SEC,Oklahoma,home,31,402.0,17.0,385.0,17.0,27.0,2.0,9.0,3.0
+401856762,13,Mississippi State,SEC,Ole Miss,away,17,332.0,131.0,201.0,33.0,27.0,3.0,11.0,1.0
+401856762,13,Ole Miss,SEC,Mississippi State,home,41,355.0,118.0,237.0,30.0,36.0,8.0,13.0,0.0
+401856765,13,Tennessee,SEC,Vanderbilt,away,26,396.0,231.0,165.0,53.0,29.0,8.0,18.0,1.0
+401856765,13,Vanderbilt,SEC,Tennessee,home,12,201.0,30.0,171.0,16.0,36.0,3.0,14.0,0.0
+401856756,13,Texas,SEC,Texas A&M,away,16,242.0,99.0,143.0,34.0,34.0,6.0,17.0,1.0
+401856756,13,Texas A&M,SEC,Texas,home,6,234.0,33.0,201.0,25.0,35.0,5.0,15.0,2.0
+401856764,13,Clemson,ACC,South Carolina,home,21,384.0,187.0,197.0,41.0,27.0,6.0,13.0,1.0
+401856764,13,South Carolina,SEC,Clemson,away,17,292.0,168.0,124.0,35.0,29.0,5.0,15.0,0.0
+401858314,13,Syracuse,ACC,Notre Dame,home,17,357.0,146.0,211.0,46.0,23.0,8.0,15.0,4.0
+401858314,13,Notre Dame,FBS Independents,Syracuse,away,52,520.0,227.0,293.0,33.0,26.0,6.0,9.0,1.0
+401862839,13,Tulane,American Athletic,South Florida,away,24,377.0,141.0,236.0,31.0,36.0,4.0,13.0,3.0
+401862839,13,South Florida,American Athletic,Tulane,home,34,306.0,91.0,215.0,35.0,37.0,7.0,16.0,1.0
+401862838,13,Memphis,American Athletic,Temple,home,31,410.0,150.0,260.0,42.0,19.0,3.0,9.0,3.0
+401862838,13,Temple,American Athletic,Memphis,away,35,397.0,197.0,200.0,41.0,34.0,9.0,16.0,1.0
+401858311,13,Miami,ACC,Boston College,home,45,533.0,102.0,431.0,31.0,40.0,7.0,13.0,1.0
+401858311,13,Boston College,ACC,Miami,away,11,134.0,74.0,60.0,33.0,21.0,4.0,14.0,2.0
+401858312,13,Wake Forest,ACC,Duke,home,31,364.0,148.0,216.0,39.0,22.0,6.0,13.0,1.0
+401858312,13,Duke,ACC,Wake Forest,away,7,230.0,71.0,159.0,30.0,29.0,3.0,12.0,2.0
+401858313,13,North Carolina,ACC,NC State,home,35,478.0,105.0,373.0,33.0,33.0,6.0,13.0,1.0
+401858313,13,NC State,ACC,North Carolina,away,6,262.0,74.0,188.0,24.0,39.0,6.0,15.0,3.0
+401858317,13,Virginia Tech,ACC,Virginia,home,13,300.0,40.0,260.0,29.0,47.0,3.0,17.0,3.0
+401858317,13,Virginia,ACC,Virginia Tech,away,37,345.0,234.0,111.0,46.0,22.0,3.0,12.0,0.0
+401864546,13,Air Force,Mountain West,New Mexico,away,19,398.0,162.0,236.0,46.0,28.0,5.0,15.0,2.0
+401864546,13,New Mexico,Mountain West,Air Force,home,42,430.0,182.0,248.0,29.0,27.0,7.0,12.0,1.0
+401864548,13,Nevada,Mountain West,UNLV,away,14,275.0,110.0,165.0,28.0,25.0,6.0,14.0,1.0
+401864548,13,UNLV,Mountain West,Nevada,home,34,429.0,195.0,234.0,42.0,22.0,5.0,11.0,0.0
+401934099,13,Western Illinois,OVC,Weber State,away,10,376.0,210.0,166.0,35.0,37.0,4.0,15.0,2.0
+401934099,13,Weber State,Big Sky,Western Illinois,home,48,607.0,157.0,450.0,33.0,34.0,5.0,11.0,0.0
+401934105,14,Montana State,Big Sky,Harvard,home,48,505.0,252.0,253.0,46.0,22.0,8.0,13.0,1.0
+401934105,14,Harvard,Ivy,Montana State,away,19,299.0,137.0,162.0,43.0,31.0,4.0,16.0,2.0
+401869546,14,Georgia Southern,Sun Belt,Louisiana Tech,home,41,518.0,180.0,338.0,24.0,36.0,6.0,13.0,1.0
+401869546,14,Louisiana Tech,Sun Belt,Georgia Southern,away,17,354.0,88.0,266.0,29.0,35.0,4.0,12.0,2.0
+401869533,14,Utah,Big 12,Texas Tech,home,34,523.0,122.0,401.0,41.0,40.0,6.0,15.0,1.0
+401869533,14,Texas Tech,Big 12,Utah,away,33,345.0,139.0,206.0,35.0,33.0,7.0,18.0,0.0
+401869542,14,San Diego State,Pac-12,Boise State,away,17,286.0,152.0,134.0,33.0,25.0,4.0,13.0,1.0
+401869542,14,Boise State,Pac-12,San Diego State,home,28,361.0,178.0,183.0,46.0,29.0,8.0,14.0,1.0
+401874049,14,New Mexico,Mountain West,North Dakota State,home,30,290.0,50.0,240.0,30.0,45.0,3.0,17.0,1.0
+401874049,14,North Dakota State,Mountain West,New Mexico,away,27,371.0,157.0,214.0,33.0,36.0,1.0,15.0,1.0
+401934110,14,Youngstown State,MVFC,Tennessee Tech,home,38,447.0,227.0,220.0,32.0,26.0,3.0,7.0,0.0
+401934110,14,Tennessee Tech,Southern,Youngstown State,away,35,441.0,95.0,346.0,24.0,37.0,5.0,7.0,2.0
+401934108,14,Lamar,Southland,Austin Peay,home,37,496.0,152.0,344.0,42.0,35.0,10.0,16.0,0.0
+401934108,14,Austin Peay,UAC,Lamar,away,43,363.0,157.0,206.0,22.0,23.0,6.0,9.0,1.0
+401934106,14,Montana,Big Sky,Tarleton State,away,14,329.0,78.0,251.0,25.0,47.0,7.0,16.0,0.0
+401934106,14,Tarleton State,UAC,Montana,home,49,435.0,197.0,238.0,41.0,30.0,7.0,11.0,0.0
+401872642,14,Prairie View A&M,SWAC,Alabama A&M,home,59,594.0,316.0,278.0,48.0,36.0,4.0,12.0,4.0
+401872642,14,Alabama A&M,SWAC,Prairie View A&M,away,57,429.0,226.0,203.0,35.0,29.0,5.0,12.0,1.0
+401934109,14,Stephen F. Austin,Southland,Lehigh,home,52,442.0,161.0,281.0,40.0,28.0,9.0,14.0,0.0
+401934109,14,Lehigh,Patriot,Stephen F. Austin,away,7,281.0,165.0,116.0,37.0,26.0,3.0,13.0,2.0
+401934104,14,Mercer,Southern,North Dakota,home,55,573.0,263.0,310.0,42.0,24.0,7.0,12.0,0.0
+401934104,14,North Dakota,MVFC,Mercer,away,14,278.0,112.0,166.0,29.0,39.0,4.0,15.0,2.0
+401934103,14,Northern Arizona,Big Sky,South Dakota,away,28,354.0,107.0,247.0,29.0,30.0,3.0,10.0,0.0
+401934103,14,South Dakota,MVFC,Northern Arizona,home,35,377.0,193.0,184.0,41.0,23.0,7.0,11.0,0.0
+401934107,14,Weber State,Big Sky,South Dakota State,away,27,426.0,95.0,331.0,34.0,49.0,6.0,13.0,3.0
+401934107,14,South Dakota State,MVFC,Weber State,home,62,524.0,319.0,205.0,38.0,24.0,7.0,13.0,0.0
+401869532,14,UTSA,American Athletic,North Texas,home,39,289.0,52.0,237.0,37.0,36.0,7.0,18.0,2.0
+401869532,14,North Texas,American Athletic,UTSA,away,38,341.0,192.0,149.0,39.0,17.0,3.0,11.0,1.0
+401869535,14,Liberty,Conference USA,Jacksonville State,home,17,273.0,161.0,112.0,29.0,18.0,4.0,9.0,0.0
+401869535,14,Jacksonville State,Conference USA,Liberty,away,20,327.0,135.0,192.0,36.0,33.0,7.0,12.0,1.0
+401869534,14,Indiana,Big Ten,UCLA,home,31,303.0,188.0,115.0,49.0,13.0,2.0,11.0,1.0
+401869534,14,UCLA,Big Ten,Indiana,away,21,289.0,120.0,169.0,20.0,44.0,3.0,15.0,2.0
+401869536,14,Toledo,Mid-American,Buffalo,away,17,397.0,147.0,250.0,50.0,35.0,8.0,17.0,1.0
+401869536,14,Buffalo,Mid-American,Toledo,home,16,229.0,42.0,187.0,25.0,28.0,2.0,14.0,1.0
+401869545,14,Texas,SEC,Georgia,away,17,289.0,95.0,194.0,27.0,37.0,5.0,14.0,2.0
+401869545,14,Georgia,SEC,Texas,home,34,397.0,142.0,255.0,44.0,25.0,6.0,14.0,1.0
+401858318,14,Miami,ACC,Wake Forest,home,31,350.0,128.0,222.0,34.0,32.0,6.0,13.0,0.0
+401858318,14,Wake Forest,ACC,Miami,away,34,342.0,136.0,206.0,36.0,19.0,7.0,11.0,1.0
+401934114,15,Stephen F. Austin,Southland,Austin Peay,home,49,543.0,183.0,360.0,32.0,37.0,4.0,11.0,2.0
+401934114,15,Austin Peay,UAC,Stephen F. Austin,away,25,303.0,53.0,250.0,29.0,36.0,4.0,15.0,1.0
+401934113,15,South Dakota,MVFC,Tarleton State,away,38,426.0,195.0,231.0,37.0,37.0,7.0,13.0,2.0
+401934113,15,Tarleton State,UAC,South Dakota,home,31,453.0,119.0,334.0,30.0,46.0,3.0,14.0,0.0
+401934112,15,South Dakota State,MVFC,Youngstown State,home,33,436.0,322.0,114.0,50.0,23.0,8.0,16.0,0.0
+401934112,15,Youngstown State,MVFC,South Dakota State,away,23,459.0,210.0,249.0,29.0,29.0,3.0,9.0,2.0
+401934111,15,Montana State,Big Sky,Mercer,home,45,506.0,286.0,220.0,44.0,23.0,5.0,12.0,1.0
+401934111,15,Mercer,Southern,Montana State,away,3,341.0,119.0,222.0,30.0,27.0,0.0,11.0,1.0
+401862844,15,Navy,American Athletic,Army,away,24,352.0,179.0,173.0,41.0,20.0,5.0,11.0,1.0
+401862844,15,Army,American Athletic,Navy,home,27,353.0,285.0,68.0,48.0,5.0,4.0,11.0,0.0

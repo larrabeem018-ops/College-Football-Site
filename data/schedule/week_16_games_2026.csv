@@ -1,0 +1,5 @@
+gameId,week,startDate,startTimeTBD,homeTeam,homeConference,awayTeam,awayConference,venue,neutralSite,spread,formattedSpread,overUnder,homeMoneyline,awayMoneyline
+401874295,16,2026-12-19T01:00:00.000Z,False,BYU,Big 12,Indiana,Big Ten,LaVell Edwards Stadium,False,1.5,Indiana -1.5,43.5,-102,-118
+401874296,16,2026-12-19T17:00:00.000Z,False,Tennessee,SEC,Iowa,Big Ten,Neyland Stadium,False,-4.0,Tennessee -4,36.5,-198,164
+401874297,16,2026-12-19T20:30:00.000Z,False,Texas,SEC,Boise State,Pac-12,DKR-Texas Memorial Stadium,False,-18.5,Texas -18.5,51.5,-1000,650
+401874298,16,2026-12-20T00:30:00.000Z,False,Miami,ACC,Texas Tech,Big 12,Hard Rock Stadium,False,-8.5,Miami -8.5,61.5,-340,270

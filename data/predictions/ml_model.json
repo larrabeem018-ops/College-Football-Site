@@ -2,97 +2,97 @@
   "sigma": 14.75,
   "market_weight": 1.1,
   "model_tilt": 0.3,
-  "games": 1934,
-  "fitted": "2026-11-20T01:52+00:00",
+  "games": 2153,
+  "fitted": "2026-12-18T02:05+00:00",
   "backtest": {
     "all": {
-      "bets": 393,
-      "won": 128,
-      "win_pct": 32.6,
-      "median_odds": 224,
-      "units": 23.5,
-      "roi": 6.0
+      "bets": 397,
+      "won": 131,
+      "win_pct": 33.0,
+      "median_odds": 209,
+      "units": 8.7,
+      "roi": 2.2
     },
     "by_season": {
       "2025": {
-        "bets": 100,
-        "won": 37,
-        "win_pct": 37.0,
-        "median_odds": 225,
-        "units": 25.4,
-        "roi": 25.4
+        "bets": 48,
+        "won": 25,
+        "win_pct": 52.1,
+        "median_odds": 197,
+        "units": 22.6,
+        "roi": 47.2
       },
       "2026": {
-        "bets": 293,
-        "won": 91,
-        "win_pct": 31.1,
-        "median_odds": 220,
-        "units": -1.8,
-        "roi": -0.6
+        "bets": 349,
+        "won": 106,
+        "win_pct": 30.4,
+        "median_odds": 214,
+        "units": -14.0,
+        "roi": -4.0
       }
     },
     "every_dog": {
-      "bets": 1867,
-      "won": 488,
-      "win_pct": 26.1,
-      "median_odds": 260,
-      "units": -200.9,
-      "roi": -10.8
+      "bets": 2075,
+      "won": 536,
+      "win_pct": 25.8,
+      "median_odds": 259,
+      "units": -236.4,
+      "roi": -11.4
     },
     "by_line": [
       {
         "label": "+1 to +2.5",
-        "bets": 60,
-        "won": 27,
-        "win_pct": 45.0,
-        "median_odds": 115,
+        "bets": 58,
+        "won": 26,
+        "win_pct": 44.8,
+        "median_odds": 114,
         "units": -1.5,
-        "roi": -2.5
+        "roi": -2.7
       },
       {
         "label": "+3 to +5",
-        "bets": 70,
-        "won": 26,
-        "win_pct": 37.1,
+        "bets": 83,
+        "won": 33,
+        "win_pct": 39.8,
         "median_odds": 145,
-        "units": -6.8,
-        "roi": -9.8
+        "units": -1.8,
+        "roi": -2.1
       },
       {
         "label": "+5.5 to +7",
-        "bets": 75,
-        "won": 36,
-        "win_pct": 48.0,
-        "median_odds": 185,
-        "units": 30.2,
-        "roi": 40.3
+        "bets": 76,
+        "won": 35,
+        "win_pct": 46.1,
+        "median_odds": 190,
+        "units": 26.7,
+        "roi": 35.1
       },
       {
         "label": "+7.5 to +10",
-        "bets": 64,
+        "bets": 63,
         "won": 18,
-        "win_pct": 28.1,
-        "median_odds": 269,
-        "units": 0.3,
-        "roi": 0.5
+        "win_pct": 28.6,
+        "median_odds": 270,
+        "units": 2.1,
+        "roi": 3.3
       },
       {
         "label": "+10.5 to +14",
-        "bets": 46,
-        "won": 13,
-        "win_pct": 28.3,
-        "median_odds": 367,
-        "units": 13.9,
-        "roi": 30.2
+        "bets": 45,
+        "won": 14,
+        "win_pct": 31.1,
+        "median_odds": 362,
+        "units": 18.0,
+        "roi": 40.1
       },
       {
         "label": "+14.5 or more",
-        "bets": 75,
-        "won": 5,
-        "win_pct": 6.7,
-        "median_odds": 830,
-        "units": -22.9,
-        "roi": -30.6
+        "bets": 68,
+        "won": 2,
+        "win_pct": 2.9,
+        "median_odds": 790,
+        "units": -44.2,
+        "roi": -65.0
       }
     ]
   }
